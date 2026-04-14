@@ -1,0 +1,3954 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="document">
+	<name>Untitled map</name>
+	<Schema name="__managed_schema" id="__managed_schema">
+		<SimpleField type="string" name="7F246FD87D83EA9202EEF">
+			<displayName>pin10</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="800832113223EA9202EEF">
+			<displayName>assessorbldgclass</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="8143837BBC23EA9202EEF">
+			<displayName>assessornbhd</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="82A0FF9582F3EA9202EEF">
+			<displayName>latitude</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="834887124F53EA9202EEF">
+			<displayName>longitude</displayName>
+		</SimpleField>
+	</Schema>
+	<gx:CascadingStyle kml:id="__managed_style_5FCD46C67F3EA9202F06">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>402f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_43059372A23EA9202F06">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>402f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2D5A1BDEEB3EA9202F06">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>80007cf5</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_100175E5E3A3EA9202F04">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_11A9F96D9FD3EA9202F04</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_12E4B7A6A363EA9202F04</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_168ABF74B03EA9202F06">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>80007cf5</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_062CD66DA43EA9202F06">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_168ABF74B03EA9202F06</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2D5A1BDEEB3EA9202F06</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_901C5DEDF03EA9202F00">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_A4AC22A2473EA9202F00</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_B254A001433EA9202F00</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_FE62607C363EA9202F03">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1041E2B8B3A3EA9202F03</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_11C4908E3803EA9202F03</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_142E66F52703EA9202F04">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c0007cf5</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_4A4ACE50F63EA9202F03">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c09f3f30</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_13D17D44CEB3EA9202F04">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_142E66F52703EA9202F04</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1554A36945D3EA9202F04</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_B0F7A710A53EA9202F03">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c02f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_A1714A69B03EA9202F03">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c02f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1554A36945D3EA9202F04">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c0007cf5</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_657CC8E4F63EA9202F04">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_11A9F96D9FD3EA9202F04">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c026a7ff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_50ECE4B7CD3EA9202F03">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c09f3f30</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2C7FC709503EA9202F03">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c02f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_C70490B1C83EA9202F01">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_DC7FE02D003EA9202F01</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_EB0038331E3EA9202F01</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_A85BB6B4BC3EA9202F01">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40007cf5</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_99441429683EA9202F01">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_A85BB6B4BC3EA9202F01</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_B81F8451A33EA9202F01</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_A4AC22A2473EA9202F00">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c05053ef</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_7271D7E9A63EA9202F01">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_6FB477D6893EA9202F01">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_7271D7E9A63EA9202F01</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_849EAA33673EA9202F01</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0AD54492513EA9202F03">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1540E9C2CD3EA9202F03</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2C7FC709503EA9202F03</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_EB0038331E3EA9202F01">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_CB943A9D753EA9202F04">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>809f3f30</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_B254A001433EA9202F00">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c05053ef</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_F3DC8C36F13EA9202F04">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>80c06b5c</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1041E2B8B3A3EA9202F03">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>802f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_DC7FE02D003EA9202F01">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_4E07561BF23EA9202F04">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_597209BD063EA9202F04</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_657CC8E4F63EA9202F04</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_D5070C41D13EA9202F04">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_EB4C3E9AEE3EA9202F04</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_F3DC8C36F13EA9202F04</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_B81F8451A33EA9202F01">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40007cf5</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_901C6B01CB3EA9202F04">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff3c8e38</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>806abb66</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_7B17BE242F3EA9202F04">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_8278FEA1433EA9202F04</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_901C6B01CB3EA9202F04</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_8278FEA1433EA9202F04">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff3c8e38</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>806abb66</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_597209BD063EA9202F04">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_32A52861523EA9202F06">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_43059372A23EA9202F06</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_5FCD46C67F3EA9202F06</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_B253EA9C913EA9202F04">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>809f3f30</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_11C4908E3803EA9202F03">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>802f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_9C464293883EA9202F03">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_A1714A69B03EA9202F03</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_B0F7A710A53EA9202F03</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_5BA1F119FD3EA9202F00">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>805053ef</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1540E9C2CD3EA9202F03">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c02f2fd3</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_849EAA33673EA9202F01">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_43BB2364FC3EA9202F00">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>805053ef</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_34690A74D73EA9202F03">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_4A4ACE50F63EA9202F03</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_50ECE4B7CD3EA9202F03</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_12E4B7A6A363EA9202F04">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>3</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>c026a7ff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_EB4C3E9AEE3EA9202F04">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff9f3f30</color>
+				<width>2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>80c06b5c</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_394A798B3B3EA9202F00">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_43BB2364FC3EA9202F00</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_5BA1F119FD3EA9202F00</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_ABD4BBD81B3EA9202F04">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_B253EA9C913EA9202F04</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_CB943A9D753EA9202F04</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="03C65831F83EA9202EEF">
+		<name>44th Ward</name>
+		<snippet></snippet>
+		<styleUrl>#__managed_style_4E07561BF23EA9202F04</styleUrl>
+		<Placemark id="19279437253EA9202EEF">
+			<name>Halsted Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6497375306066</longitude>
+				<latitude>41.94629395432241</latitude>
+				<altitude>181.2731194644272</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>310.7371841429631</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65003119927336,41.94620835519126,0 -87.65002326578642,41.94594615862916,0 -87.6495415888418,41.94595632178112,0 -87.64955393457343,41.94621662014847,0 -87.65003119927336,41.94620835519126,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="28688ECE9A3EA9202EEF">
+			<name>Addison Gas Station</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64954596958641</longitude>
+				<latitude>41.94692981260784</latitude>
+				<altitude>181.0367723118011</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>310.9735261236347</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6500587018031,41.94723313895094,0 -87.65005475345991,41.94698051584623,0 -87.64960484413355,41.94698508704963,0 -87.64960776734188,41.94723711934092,0 -87.6500587018031,41.94723313895094,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="3F86B63CAB3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64881922558054</longitude>
+				<latitude>41.94484796484745</latitude>
+				<altitude>180.2308267426238</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99960052431517</gx:fovy>
+				<range>237.0513079223747</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64929365836937,41.94476746371272,0 -87.64929427014725,41.94455008834537,0 -87.64848969769911,41.94455698134215,0 -87.64849825923886,41.94477068523147,0 -87.64929365836937,41.94476746371272,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="461627D3653EA9202EEF">
+			<name>1040 W. Belmont</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.66710794235901</longitude>
+				<latitude>41.93994418550971</latitude>
+				<altitude>180.1540943801089</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99960052431517</gx:fovy>
+				<range>7817.972626131959</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_7B17BE242F3EA9202F04</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6559183494446,41.94021208383708,0 -87.65591641062181,41.93999725430348,0 -87.65554604293398,41.93999457851485,0 -87.6555543496428,41.94021048824371,0 -87.6559183494446,41.94021208383708,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="59CDF0C3DC3EA9202EEF">
+			<name>Optima Parking</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64601029241418</longitude>
+				<latitude>41.94453773568245</latitude>
+				<altitude>180.4297240524926</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>30.00014121341116</gx:fovy>
+				<range>295.1583839108935</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6464866748825,41.94456866467829,0 -87.64634723992592,41.94420581440212,0 -87.64548894357219,41.94420770210822,0 -87.64572204686907,41.9445739828547,0 -87.6464866748825,41.94456866467829,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="69B7332B9E3EA9202EEF">
+			<name>Btown Ace Hardware Parking</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6492119748324</longitude>
+				<latitude>41.94204884633452</latitude>
+				<altitude>180.3656421040603</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>30.00014121341116</gx:fovy>
+				<range>170.8876172748023</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6492202768363,41.94211890207797,0 -87.64921420405494,41.94189656859999,0 -87.64881507616506,41.94190346613441,0 -87.64882903995714,41.94212786999398,0 -87.6492202768363,41.94211890207797,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="7CC4EF83F93EA9202EEF">
+			<name>Boystown 7/11</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64901386512398</longitude>
+				<latitude>41.94394884902877</latitude>
+				<altitude>180.5242518515584</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>30.00014121341116</gx:fovy>
+				<range>176.8732902534612</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64927446542875,41.9439841382547,0 -87.64926806141692,41.94371450522842,0 -87.64885333054058,41.94371762624043,0 -87.64887533550151,41.94399221655053,0 -87.64927446542875,41.9439841382547,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="814DD0712C3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64282071476219</longitude>
+				<latitude>41.94207513881182</latitude>
+				<altitude>179.3825236749047</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>189.4548444579232</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64278709552266,41.94216793300031,0 -87.64278358882653,41.94194138963725,0 -87.64303228129032,41.94194065095566,0 -87.64304231336286,41.94170225123958,0 -87.6425820987959,41.94171311641965,0 -87.64260383943517,41.94217069799882,0 -87.64278709552266,41.94216793300031,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="993213163C3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64227847569174</longitude>
+				<latitude>41.94373942674409</latitude>
+				<altitude>179.6113219368931</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>322.8956196823128</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64190958710032,41.94391180188313,0 -87.64190873957573,41.9434222105301,0 -87.64169216499793,41.94342309795196,0 -87.64169750048804,41.94373121410767,0 -87.64172195889356,41.9437308196947,0 -87.64172249352492,41.94390324772536,0 -87.64190958710032,41.94391180188313,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="A60290C7AF3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64584956909302</longitude>
+				<latitude>41.94035430137585</latitude>
+				<altitude>180.4176246184975</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>334.7310058417861</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64613454085242,41.94055316337342,0 -87.64611150392236,41.9401230068965,0 -87.64556448827204,41.9401300186609,0 -87.64557874093425,41.94056347570285,0 -87.64613454085242,41.94055316337342,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="BADD9519A33EA9202EEF">
+			<name>Nursing Home Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65118757749839</longitude>
+				<latitude>41.94133183960893</latitude>
+				<altitude>183.6803749867235</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>288.3313524866753</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6515551385061,41.941213177972,0 -87.65125740841449,41.94083982800179,0 -87.65069105873489,41.94107861115038,0 -87.65098087503208,41.94144233250444,0 -87.6515551385061,41.941213177972,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="C585269C3A3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64844385365429</longitude>
+				<latitude>41.94034362442701</latitude>
+				<altitude>181.0731258741967</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>155.2673523174781</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64862865894358,41.9405442486464,0 -87.64861938186242,41.94009175622607,0 -87.64818420704829,41.94009339195017,0 -87.64819761387858,41.94054639726605,0 -87.64862865894358,41.9405442486464,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="D94BCD954F3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64538170793332</longitude>
+				<latitude>41.94335880584628</latitude>
+				<altitude>180.1677719760523</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>222.1072494263717</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64557723179229,41.94359768429614,0 -87.64557481972412,41.94327872209611,0 -87.64532669930151,41.94331383882178,0 -87.64527278187653,41.94337857683107,0 -87.64528442819072,41.94360033652089,0 -87.64557723179229,41.94359768429614,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="E1FB5947A63EA9202EEF">
+			<name>Broadway Methodist Church Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64540870712838</longitude>
+				<latitude>41.94299230596882</latitude>
+				<altitude>180.8907646808747</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>120.3632435712279</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64548980372982,41.94310482238911,0 -87.64548424639257,41.94285789076969,0 -87.64525074615548,41.94286300128919,0 -87.64524881902693,41.94298131979522,0 -87.6452049098833,41.94299644610154,0 -87.64526794007199,41.9430982238308,0 -87.64535336737325,41.94307542346174,0 -87.64548980372982,41.94310482238911,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="F2F1FC8B563EA9202EEF">
+			<name>Clark Street Strip Mall</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64767103847053</longitude>
+				<latitude>41.93710205617668</latitude>
+				<altitude>183.1083483629772</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>261.7647013709211</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64836620180698,41.93727873709999,0 -87.64776574807485,41.9365268513594,0 -87.64742252330205,41.93653213227727,0 -87.64743383284079,41.93697171996796,0 -87.64727080570877,41.93697513582742,0 -87.64728718371406,41.93729706872133,0 -87.64836620180698,41.93727873709999,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="106196E43053EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64721167823724</longitude>
+				<latitude>41.93716623151364</latitude>
+				<altitude>182.3898483225875</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>262.4831837734746</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64726250535728,41.93729307638649,0 -87.64724434708839,41.93697534256776,0 -87.64687381096263,41.93696716351514,0 -87.64687844827435,41.9372287239931,0 -87.64726250535728,41.93729307638649,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="1109B658C483EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64727078724454</longitude>
+				<latitude>41.94485993237451</latitude>
+				<altitude>180.5242494565586</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>152.8393365413467</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64762912029123,41.94484881333493,0 -87.64757736365385,41.94470892752805,0 -87.64717560664667,41.94471130363302,0 -87.64695896416369,41.94471351986724,0 -87.6469609488059,41.94484881027,0 -87.64762912029123,41.94484881333493,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="12DA4F510453EA9202EEF">
+			<name>Corner Retail</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65464682979692</longitude>
+				<latitude>41.94531860425581</latitude>
+				<altitude>182.6898913024387</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>519.4789781881265</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6543913209568,41.9451661130071,0 -87.65455261613526,41.94516152963379,0 -87.65468251219623,41.94510259861212,0 -87.65439117909516,41.94474979879899,0 -87.6543913209568,41.9451661130071,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="13636123B5B3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64872662848067</longitude>
+				<latitude>41.93809253993076</latitude>
+				<altitude>182.9266238293376</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>189.7622605470315</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64903276823468,41.93809326966756,0 -87.64889845830056,41.93793288841661,0 -87.64830413640598,41.93793888544313,0 -87.64831145090122,41.93810190074979,0 -87.64903276823468,41.93809326966756,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="141524E77E03EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65375666663644</longitude>
+				<latitude>41.94416404285013</latitude>
+				<altitude>184.5526280702182</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>398.6697280724184</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_ABD4BBD81B3EA9202F04</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65409361312345,41.94437901247283,0 -87.65358972198102,41.94372203474401,0 -87.65363524517073,41.94439155837932,0 -87.65409361312345,41.94437901247283,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="15E032A77203EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64904010001672</longitude>
+				<latitude>41.94148341869109</latitude>
+				<altitude>181.1471544885454</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>163.1970116760386</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64920058252154,41.941562387132,0 -87.6491941080305,41.94142436304951,0 -87.64863935000933,41.94143284065901,0 -87.64864465092904,41.94157501921412,0 -87.64920058252154,41.941562387132,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="161FF9A3DBD3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64835123281419</longitude>
+				<latitude>41.94514036254509</latitude>
+				<altitude>180.0006830340074</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>152.4596526974346</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6484939227806,41.94509809848308,0 -87.64849091658921,41.94479165832764,0 -87.64830097867025,41.94479745159888,0 -87.64831336246864,41.94496193388408,0 -87.64793464390236,41.9449579731317,0 -87.64798483276263,41.94509908419442,0 -87.6484939227806,41.94509809848308,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="1755987D3F33EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6426913742451</longitude>
+				<latitude>41.93941264416904</latitude>
+				<altitude>179.7597654353356</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>148.2483987817614</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64271900437275,41.93953047426036,0 -87.64271678531392,41.93919686448234,0 -87.64255402069521,41.93919733156496,0 -87.64256400349053,41.93953444209859,0 -87.64271900437275,41.93953047426036,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="18FA47D72D13EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64156184354142</longitude>
+				<latitude>41.93852252832169</latitude>
+				<altitude>181.0291461615557</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>220.458024166328</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_D5070C41D13EA9202F04</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64166635129386,41.93865314523871,0 -87.64166070033187,41.9382863441868,0 -87.64150750709463,41.93828647105703,0 -87.64151493356263,41.93865889307794,0 -87.64166635129386,41.93865314523871,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="198D1BC30693EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6411722349373</longitude>
+				<latitude>41.93814953300542</latitude>
+				<altitude>181.1981285850182</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>220.2890362893959</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_394A798B3B3EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64108504876037,41.93828672165117,0 -87.64107079162072,41.93780395230775,0 -87.64086961594678,41.93780488221957,0 -87.64088802367496,41.938292321858,0 -87.64108504876037,41.93828672165117,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="1A475FE44283EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6591166897655</longitude>
+				<latitude>41.95195917727463</latitude>
+				<altitude>185.6711701327434</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>657.8059969655442</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65927685889116,41.95265121105962,0 -87.65923639803327,41.95115756164633,0 -87.65766165066273,41.95118054789347,0 -87.6577342867778,41.95267442570115,0 -87.65927685889116,41.95265121105962,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="1B511FB69623EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65838419651132</longitude>
+				<latitude>41.95013099498057</latitude>
+				<altitude>183.9283222166065</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>196.0702296335876</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65872439682447,41.95012751482787,0 -87.65854690359882,41.94990407320832,0 -87.65813728665299,41.95006690002106,0 -87.65833510704647,41.9502992567319,0 -87.65872439682447,41.95012751482787,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="1CDB1BB4A063EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6575200432388</longitude>
+				<latitude>41.9493717786258</latitude>
+				<altitude>183.9677613662346</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>224.9882713819898</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65741399368179,41.94939512486943,0 -87.65740450723746,41.94911371184396,0 -87.65707883388839,41.94911971208009,0 -87.65708636054771,41.94940475921057,0 -87.65741399368179,41.94939512486943,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="1D6F67E9F5F3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65790734044872</longitude>
+				<latitude>41.94933313241945</latitude>
+				<altitude>183.8402722990957</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>170.3110397243291</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65801784946169,41.94924466561189,0 -87.65790258843695,41.94910342070168,0 -87.65763718991961,41.9491064493917,0 -87.65764770912345,41.94932793338125,0 -87.65782725927477,41.94932477561844,0 -87.65801784946169,41.94924466561189,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="1E54D2470073EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6577959129053</longitude>
+				<latitude>41.94847404156252</latitude>
+				<altitude>184.3250730054864</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99891191116119</gx:fovy>
+				<range>160.5521231026978</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65807569011002,41.94830383768625,0 -87.65797661463067,41.94817837378258,0 -87.65757288886998,41.94835275160066,0 -87.65767377613601,41.94847381318363,0 -87.65807569011002,41.94830383768625,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="1FFE0D5F1AE3EA9202EEF">
+			<name>1429229029</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">150</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9333125245625</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6524380670422</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429229029</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6523920834917,41.9334754440003,0 -87.6524839759421,41.9334740686772,0 -87.65247252774689,41.9331338822598,0 -87.652380633014,41.9331352589331,0 -87.6523920834917,41.9334754440003,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="20333A646453EA9202EEF">
+			<name>1429226020</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">150</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9338650760908</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.650847258289</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429226020</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65080149718681,41.9340321328348,0 -87.65089398229691,41.9340304872009,0 -87.6508814512672,41.9336821713455,0 -87.6507890384034,41.9336839820527,0 -87.65080149718681,41.9340321328348,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="21B0865B7ED3EA9202EEF">
+			<name>1420323080</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9421422535702</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6599634071503</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420323080</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.659951201288,41.9421545468873,0 -87.65997128973299,41.9421241442251,0 -87.65995043516421,41.9421244808853,0 -87.659951201288,41.9421545468873,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="229E0240ED83EA9202EEF">
+			<name>1420322011</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9422598616759</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.663178852696</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420322011</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6631303628545,41.9424259409373,0 -87.66322550244141,41.9424245746188,0 -87.6632164298149,41.9420904964235,0 -87.6631976783725,41.9420769952057,0 -87.6631209945152,41.9420780294757,0 -87.6631303628545,41.9424259409373,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="23C518EBFFD3EA9202EEF">
+			<name>1420322014</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9422630368355</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6629018265859</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420322014</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66285486525931,41.9424299855297,0 -87.66294669729599,41.9424286556976,0 -87.6629372598961,41.9420804145135,0 -87.6628454295091,41.9420816345798,0 -87.66285486525931,41.9424299855297,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="24D7A767B873EA9202EEF">
+			<name>1421309023</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">092</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9425177147969</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.645168917501</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1421309023</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6451475757264,41.9426827859105,0 -87.6451887495171,41.9426822094322,0 -87.6451787164881,41.9423368173554,0 -87.64505263997519,41.94236217858395,0 -87.64505124846576,41.94241271019162,0 -87.64504866938969,41.94252071866705,0 -87.64504992343703,41.94269535681841,0 -87.6451475757264,41.9426827859105,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="252D8BC4B9B3EA9202EEF">
+			<name>1420318027</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9427985918064</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6623676902738</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420318027</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6623206346389,41.9429637428409,0 -87.66241254153201,41.9429623589905,0 -87.66240321604251,41.9426177408169,0 -87.66231131021981,41.9426190697826,0 -87.6623206346389,41.9429637428409,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="26E465F7E753EA9202EEF">
+			<name>1420418010</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9430243290758</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6539224066888</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420418010</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6537522891801,41.943019713043,0 -87.65408205280831,41.9430145836793,0 -87.6540819956993,41.9430132112341,0 -87.65375149514711,41.9430183362358,0 -87.6537522891801,41.943019713043,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="2777FDE59393EA9202EEF">
+			<name>1420318015</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9431856711863</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6624701551193</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420318015</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6624230986851,41.9433507820131,0 -87.6625150061403,41.9433493973988,0 -87.6625056794872,41.9430048348191,0 -87.6624137725413,41.9430062180577,0 -87.6624230986851,41.9433507820131,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="28F8769BC0A3EA9202EEF">
+			<name>1420311041</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9436223560996</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6648053150752</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420311041</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66459682240099,41.9436413427631,0 -87.6646415269349,41.9436406152207,0 -87.6646936586389,41.9436397662619,0 -87.6647456399843,41.9436389719741,0 -87.66479777112001,41.9436381771629,0 -87.66484990132879,41.9436373830087,0 -87.6649020324554,41.9436365888362,0 -87.6649571768085,41.9436357024126,0 -87.66501592465291,41.9436347820538,0 -87.6650157809236,41.9436274267207,0 -87.6650147210909,41.943588123391,0 -87.664885682098,41.9435901164096,0 -87.6648228165779,41.943591122495,0 -87.6647600251398,41.943592074093,0 -87.6646972331269,41.9435930805376,0 -87.6646344411124,41.9435940869479,0 -87.6645717231801,41.943595038871,0 -87.66457221087209,41.9436188059283,0 -87.6645961803483,41.9436184522697,0 -87.66459682240099,41.9436413427631,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="2903925BA423EA9202EEF">
+			<name>1420413046</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9438421761493</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6524484453962</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420413046</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6524017088275,41.9440059940913,0 -87.6524935428908,41.9440046184385,0 -87.6524836555693,41.9436626300252,0 -87.65239182198211,41.9436640070458,0 -87.6524017088275,41.9440059940913,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="2A7DBF3A0F63EA9202EEF">
+			<name>1420310023</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9442978898702</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6655092259108</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420310023</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6652776474007,41.9443450261711,0 -87.66573197253391,41.9443379543027,0 -87.6657292969941,41.9442350306887,0 -87.66527489907359,41.9442421028102,0 -87.66527675557001,41.9443108280655,0 -87.6652776474007,41.9443450261711,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="2B83AF387693EA9202EEF">
+			<name>1421307007</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">062</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9440879631152</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6439487469032</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1421307007</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6439144040104,41.9442916199344,0 -87.64409366697591,41.9442611377627,0 -87.64397806358809,41.9438825106214,0 -87.6439708584082,41.9438825771287,0 -87.6438054285781,41.9438845474835,0 -87.6437902090145,41.9438847305003,0 -87.6439144040104,41.9442916199344,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="2CD648B08033EA9202EEF">
+			<name>1420311006</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9445661623809</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6648249491946</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420311006</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6645986808246,41.9445961201334,0 -87.66504153955459,41.9445892044363,0 -87.66503968331391,41.9445204784962,0 -87.66459682597841,41.944527394195,0 -87.6645986808246,41.9445961201334,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="2DA699F2A463EA9202EEF">
+			<name>1421304024</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">092</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9443836087297</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6460027354359</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1421304024</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6457080772512,41.9445679065282,0 -87.6464609480475,41.9445614911087,0 -87.646420927169,41.9444339201661,0 -87.64638360945629,41.9443148724429,0 -87.6463779953482,41.9442968368108,0 -87.6463450146444,41.9441915360904,0 -87.64548171914311,41.9441988808917,0 -87.6455571470546,41.9443218893405,0 -87.64563264968341,41.944444898185,0 -87.6457080772512,41.9445679065282,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="2ECEFE01C953EA9202EEF">
+			<name>Misused Land</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_99441429683EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9456216977188</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6556488330277</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420402017</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6554979770806,41.9457657937926,0 -87.6558914287488,41.9455862844059,0 -87.6558446998216,41.9455281057683,0 -87.6557926034705,41.9454631446711,0 -87.6553953048823,41.9456378560771,0 -87.6554513209779,41.9457076154271,0 -87.6554979770806,41.9457657937926,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="2F52E373DEE3EA9202EEF">
+			<name>1420303009</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9459377246001</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6648630671698</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420303009</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66463710353651,41.9459845328546,0 -87.665080408382,41.9459780573232,0 -87.66507847569289,41.9459096060626,0 -87.6650774383058,41.9458751875805,0 -87.6646342086046,41.9458816635392,0 -87.6646351718951,41.9459160267091,0 -87.66463710353651,41.9459845328546,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="30B5857066C3EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9461997695885</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6515245940782</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420406015</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65129777146809,41.9462302676646,0 -87.6517418213313,41.9462229699229,0 -87.65173962121909,41.9461535289567,0 -87.65129608643549,41.9461608290644,0 -87.65129777146809,41.9462302676646,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="31787B3B7B33EA9202EEF">
+			<name>1420302005</name>
+			<snippet></snippet>
+			<description>201</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9467531561556</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6656974208981</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420302005</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 201</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6656511857374,41.9469303278703,0 -87.6657430250109,41.9469288305146,0 -87.66573216545019,41.9465603848115,0 -87.66564025491709,41.946561716406,0 -87.6656511857374,41.9469303278703,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="3201E4E72A33EA9202EEF">
+			<name>1420121037</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9473223185686</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6660807161489</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420121037</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6660337821608,41.9474865533276,0 -87.6661255484733,41.9474851663838,0 -87.66611611081299,41.9471423043961,0 -87.6660243438476,41.9471438010979,0 -87.6660337821608,41.9474865533276,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="33D63D31CEA3EA9202EEF">
+			<name>1420122013</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.947729058742</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6649139048137</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420122013</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6646872284836,41.9477587941949,0 -87.6651309768161,41.947752212674,0 -87.6651290466894,41.9476835961111,0 -87.66468529883279,41.9476901776281,0 -87.6646872284836,41.9477587941949,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="34895FD385D3EA9202EEF">
+			<name>1420124015</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9481083325371</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.662485441828</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420124015</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6622533153147,41.9481493650582,0 -87.6627085495975,41.948142420281,0 -87.6627079072846,41.948119529108,0 -87.6627060463565,41.9480515722138,0 -87.66225081363901,41.9480585169913,0 -87.6622526731646,41.948126473884,0 -87.6622533153147,41.9481493650582,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="35047F2ACD03EA9202EEF">
+			<name>1420121016</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9484040883162</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6656228467506</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420121016</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66539250994281,41.9484339693317,0 -87.6658435432692,41.9484272079084,0 -87.66584168702791,41.9483584820255,0 -87.66539058067031,41.9483652430173,0 -87.66539250994281,41.9484339693317,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="367B1FF03BB3EA9202EEF">
+			<name>1420224019</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9483185288401</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6584685024371</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420224019</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6584193537595,41.9484813886858,0 -87.658513845485,41.9484797487429,0 -87.6585048728503,41.9481384806224,0 -87.65841280913109,41.9481400799476,0 -87.6584193537595,41.9484813886858,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="37DF03EA29B3EA9202EEF">
+			<name>1420224020</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9482921777311</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6582795816077</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420224020</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6582911114843,41.9484836533807,0 -87.65832964296639,41.9484830017751,0 -87.6584193537595,41.9484813886858,0 -87.65841280913109,41.9481400799476,0 -87.65832074482221,41.9481417347658,0 -87.6580191844989,41.9481469852144,0 -87.6582911114843,41.9484836533807,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="380E5C7B3123EA9202EEF">
+			<name>1420125016</name>
+			<snippet></snippet>
+			<description>201</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9487387862152</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6607777184543</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420125016</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 201</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66054577473869,41.948768620313,0 -87.6609998366921,41.9487617303334,0 -87.6609981294631,41.9486932241069,0 -87.6605440689149,41.9487001140888,0 -87.66054577473869,41.948768620313,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="39C1CE6A1603EA9202EEF">
+			<name>1420224007</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9487058474113</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.658385937245</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420224007</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65833893471221,41.9488705940664,0 -87.6584303355303,41.9488692097563,0 -87.6584213916725,41.9485252531798,0 -87.6583299899561,41.9485268563292,0 -87.65833109689871,41.9485681906756,0 -87.658333129711,41.9486472908268,0 -87.65833893471221,41.9488705940664,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="3AFA2A0DD4C3EA9202EEF">
+			<name>1420114036</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9494241038798</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6644567594481</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420114036</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6642289000695,41.9494539135637,0 -87.6646749388632,41.9494472922884,0 -87.6646730847811,41.9493785664129,0 -87.66422704554741,41.9493851876792,0 -87.6642289000695,41.9494539135637,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="3BD1EC2772B3EA9202EEF">
+			<name>1420114013</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.949760122358</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6649689263303</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420114013</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6647430531128,41.9497898915477,0 -87.6651851246348,41.9497833000748,0 -87.66518334202451,41.949714629511,0 -87.6647411230237,41.9497212201188,0 -87.6647430531128,41.9497898915477,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="3CA734A70FF3EA9202EEF">
+			<name>1420117012</name>
+			<snippet></snippet>
+			<description>200</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9498604406305</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6613234735725</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420117012</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 200</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6610906137725,41.9498972124723,0 -87.6615474070724,41.9498901167951,0 -87.6615469618424,41.9498765028987,0 -87.6615448153167,41.9498079399241,0 -87.6610880225963,41.9498150362813,0 -87.66109016955861,41.9498835985802,0 -87.6610906137725,41.9498972124723,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="3D27F2957A13EA9202EEF">
+			<name>1420220009</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9501026830042</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6540509405166</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420220009</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65382540242661,41.9501327610815,0 -87.6542669799553,41.9501254945535,0 -87.65426498792669,41.9500568774863,0 -87.65382333734691,41.9500641442612,0 -87.65382540242661,41.9501327610815,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="3E8ADEB4F393EA9202EEF">
+			<name>1420113026</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9503681633328</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6656728561716</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420113026</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6654434709171,41.9503979699909,0 -87.66589238584859,41.9503913051566,0 -87.6658908221124,41.9503226351961,0 -87.6654416871162,41.9503292980589,0 -87.6654434709171,41.9503979699909,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="3F8D4E527043EA9202EEF">
+			<name>1420109014</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9516238456558</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6625884345209</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420109014</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66235558950559,41.9516538824372,0 -87.6628114386052,41.9516467762319,0 -87.66280980555599,41.9515781065302,0 -87.66235395844021,41.9515851578572,0 -87.66235558950559,41.9516538824372,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="401CDE9BC8B3EA9202EEF">
+			<name>1420331031</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9400919328088</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6597858525405</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420331031</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6597383402231,41.9402510578578,0 -87.65983075779231,41.9402496790641,0 -87.65982183539479,41.939917082573,0 -87.65972941737979,41.9399184620437,0 -87.6597383402231,41.9402510578578,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="4154ACB9DE63EA9202EEF">
+			<name>1420331032</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9400933116793</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.659693434947</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420331032</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.659645922658,41.9402524358909,0 -87.6597383402231,41.9402510578578,0 -87.65972941737979,41.9399184620437,0 -87.65963700029501,41.9399198400733,0 -87.659645922658,41.9402524358909,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="42431DC888E3EA9202EEF">
+			<name>1420421013</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9407323867038</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6586468899338</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420421013</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65841335724519,41.940762262972,0 -87.65887081673991,41.9407554561792,0 -87.65886889401131,41.9406867852833,0 -87.6584114350146,41.9406935913861,0 -87.65841335724519,41.940762262972,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="436FDB0CADA3EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9412936521798</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6606531654577</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420327010</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65998611439311,41.94155693261106,0 -87.6606249382195,41.9415393971908,0 -87.6607163308458,41.9415377914587,0 -87.66080765144901,41.9415361310336,0 -87.6607974035722,41.9411890923444,0 -87.6607961736968,41.9411452325683,0 -87.66078592833141,41.9407981389853,0 -87.6607662964512,41.9407984637469,0 -87.6603317893675,41.94078520735352,0 -87.66035276210171,41.94116322726138,0 -87.65997572439241,41.94121140088392,0 -87.65998611439311,41.94155693261106,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="44777658FE73EA9202EEF">
+			<name>1421311019</name>
+			<snippet></snippet>
+			<description>201</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">092</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9416070560956</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6470503652246</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1421311019</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 201</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6470124146357,41.9417417608944,0 -87.6470855701648,41.9417407711795,0 -87.64707749354579,41.9414587822591,0 -87.6469925012866,41.9414599207491,0 -87.6470052713362,41.9414893046161,0 -87.6470124146357,41.9417417608944,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="457A158149B3EA9202EEF">
+			<name>1421311020</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">092</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9416238317097</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6469810588352</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1421311020</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6469453614267,41.9417426772755,0 -87.6470124146357,41.9417417608944,0 -87.6470052713362,41.9414893046161,0 -87.64693814580311,41.9414902205611,0 -87.6469453614267,41.9417426772755,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="46B1398B3EB3EA9202EEF">
+			<name>1420323008</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9418846329642</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6611084644482</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420323008</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.660873745586,41.9419132989853,0 -87.6613333428421,41.941906604682,0 -87.66133161469919,41.9418402394313,0 -87.6608720895901,41.941846934151,0 -87.660873745586,41.9419132989853,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="470E7C08FA03EA9202EEF">
+			<name>1428104029</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">092</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9384027685287</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.646796193778</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1428104029</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6466696287177,41.9383978603645,0 -87.64691216935989,41.9383945363942,0 -87.646912123533,41.9383919551846,0 -87.6468116224799,41.9383933308191,0 -87.6466695834747,41.9383952256461,0 -87.6466696287177,41.9383978603645,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="484175A47213EA9202EEF">
+			<name>1429200009</name>
+			<snippet></snippet>
+			<description>201</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9390409088098</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6585959897618</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429200009</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 201</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6583626805798,41.9390710330805,0 -87.65882027961609,41.9390637889016,0 -87.6588177704275,41.9389950596553,0 -87.6583601709638,41.9390023038225,0 -87.6583626805798,41.9390710330805,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="49263B12D1C3EA9202EEF">
+			<name>1429202025</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9391537704637</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6556540350474</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429202025</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6554206706131,41.9391835570508,0 -87.6558781913262,41.9391768722955,0 -87.6558757567266,41.9391082525135,0 -87.6554184570186,41.9391149385648,0 -87.6554206706131,41.9391835570508,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="4AA0FEE45993EA9202EEF">
+			<name>1429202005</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9396474814112</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6556702868033</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429202005</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65562410653691,41.9397980348501,0 -87.6557160842933,41.9397966574579,0 -87.6557049405441,41.9394812263369,0 -87.6556129665712,41.9394825495449,0 -87.65562410653691,41.9397980348501,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="4B3D72EFE443EA9202EEF">
+			<name>1420424019</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9400353786915</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6550322955591</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420424019</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6550264347438,41.9400717817585,0 -87.6550285669986,41.9400717394712,0 -87.6550271753092,41.9399880326552,0 -87.6550241609867,41.9399880697314,0 -87.6550264347438,41.9400717817585,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="4C8B964241A3EA9202EEF">
+			<name>1429209004</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">150</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9376696142281</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6561169922728</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429209004</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65588427052811,41.9376996412651,0 -87.65634061036739,41.9376923981529,0 -87.6563382485612,41.9376238892465,0 -87.65588190887961,41.9376310767806,0 -87.65588427052811,41.9376996412651,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="4D0600E6EA43EA9202EEF">
+			<name>1429211002</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">150</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9378002368838</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6536854671135</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429211002</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6534491742606,41.9378312948497,0 -87.6539125084856,41.9378231155761,0 -87.6539102341013,41.9377534538851,0 -87.6534469003805,41.9377616331533,0 -87.6534491742606,41.9378312948497,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="4EE17BFFFE13EA9202EEF">
+			<name>1420226013</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9489686061396</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6567408225639</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420226013</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6566653358628,41.9489673647414,0 -87.6568048210907,41.9489650432527,0 -87.6568045355308,41.948954068152,0 -87.65666507214711,41.9489564988515,0 -87.6566653358628,41.9489673647414,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="4F3636599AE3EA9202EEF">
+			<name>1420425037</name>
+			<snippet></snippet>
+			<description>190</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9415283806956</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6531744327199</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420425037</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 190</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6530378691014,41.9413887114864,0 -87.6530422930385,41.9415257831303,0 -87.6530445784729,41.9415942374028,0 -87.6530467338937,41.9416612645982,0 -87.65328928560091,41.9416580356364,0 -87.6532870608289,41.9415906794146,0 -87.6532848492259,41.9415221706994,0 -87.6533042402182,41.9415218828377,0 -87.6533024359523,41.9414533477205,0 -87.6533006348981,41.9413848565289,0 -87.65328042327459,41.9413851532504,0 -87.6530378691014,41.9413887114864,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5068C3B3BC83EA9202EEF">
+			<name>1420426061</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">084</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.941502608214</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6527147597898</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1420426061</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6526137927637,41.9413251110509,0 -87.6526249334779,41.9416668867991,0 -87.65271455812371,41.9416656618318,0 -87.6528041812645,41.94166449167,0 -87.6527930419274,41.9413224964087,0 -87.6527034175145,41.9413238312079,0 -87.6526137927637,41.9413251110509,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="51B99956C923EA9202EEF">
+			<name>1429222025</name>
+			<snippet></snippet>
+			<description>241</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">150</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9347970171347</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6501426035722</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429222025</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 241</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65009717488461,41.9349628441896,0 -87.65018878227841,41.9349609194811,0 -87.6501765173509,41.934615568263,0 -87.65008491278689,41.9346172741279,0 -87.65009717488461,41.9349628441896,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="52CB126DC9B3EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<styleUrl>#__managed_style_C70490B1C83EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">150</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9350457656478</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6576880511454</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429219016</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 201</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6576416822399,41.9352080386099,0 -87.65773482754641,41.9352066664607,0 -87.6577228945191,41.934867794314,0 -87.65762975027771,41.9348691122623,0 -87.6576416822399,41.9352080386099,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="53C4799F2373EA9202EEF">
+			<name>1429216018</name>
+			<snippet></snippet>
+			<description>201</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">150</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9355956790899</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.6556623906543</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1429216018</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 201</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6556163974426,41.9357566909766,0 -87.6557082223012,41.9357551473398,0 -87.6556968594645,41.9354189691012,0 -87.6556050356765,41.9354204571655,0 -87.6556163974426,41.9357566909766,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="544D25390F13EA9202EEF">
+			<name>1428203039</name>
+			<snippet></snippet>
+			<description>100</description>
+			<styleUrl>#__managed_style_6FB477D6893EA9202F01</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="7F246FD87D83EA9202EEF">062</SimpleData>
+					<SimpleData name="800832113223EA9202EEF">41.9361914281278</SimpleData>
+					<SimpleData name="8143837BBC23EA9202EEF">-87.63885736518</SimpleData>
+					<SimpleData name="82A0FF9582F3EA9202EEF">1428203039</SimpleData>
+					<SimpleData name="834887124F53EA9202EEF">Class: 100</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6387148237353,41.9362163813342,0 -87.6389904285785,41.9362134936526,0 -87.638988390387,41.9361507485257,0 -87.638712783969,41.9361536368793,0 -87.6387148237353,41.9362163813342,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5500DFB47773EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65320337540949</longitude>
+				<latitude>41.93428177344985</latitude>
+				<altitude>183.4868002758926</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>328.1049242040172</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6538086913076,41.93438006595662,0 -87.65379827386299,41.93400975076901,0 -87.65345830731712,41.93401456655759,0 -87.65347528126564,41.9343934552159,0 -87.6538086913076,41.93438006595662,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="56C1E69B3E53EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64857066825414</longitude>
+				<latitude>41.93357758210041</latitude>
+				<altitude>183.0726215888475</altitude>
+				<heading>-1.95127987228895</heading>
+				<tilt>23.23019712211972</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>583.3774872838694</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64891639831019,41.93338042909042,0 -87.64889263724938,41.93281350311967,0 -87.64844485738237,41.93282434253781,0 -87.64844908922932,41.93338422198211,0 -87.64891639831019,41.93338042909042,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="57771C3CD6C3EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.63775129407588</longitude>
+				<latitude>41.93720082108526</latitude>
+				<altitude>178.9836416899197</altitude>
+				<heading>-1.951242592980625</heading>
+				<tilt>23.2289781417297</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>239.6884551775292</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_34690A74D73EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.63797379694284,41.9371641175719,0 -87.63794791442082,41.93702416483279,0 -87.63732693121614,41.93703591418708,0 -87.63740077264549,41.93722654148586,0 -87.63788751099041,41.93722663237413,0 -87.63788536521766,41.93716733706961,0 -87.63797379694284,41.9371641175719,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5818FA8914F3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64954943669309</longitude>
+				<latitude>41.93771169436303</latitude>
+				<altitude>183.0110895908368</altitude>
+				<heading>-1.951260827388893</heading>
+				<tilt>23.22957421888514</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>407.7514995399542</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64971410706899,41.93808481531183,0 -87.64969609468842,41.93744402221829,0 -87.64931077937852,41.93745850057329,0 -87.64932868121603,41.93809380708537,0 -87.64971410706899,41.93808481531183,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="59E00EC92EE3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64866341660088</longitude>
+				<latitude>41.93727560179954</latitude>
+				<altitude>183.4243360641975</altitude>
+				<heading>-1.951260777925241</heading>
+				<tilt>23.22957262377928</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>407.3017614019773</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6490911986217,41.93712882083887,0 -87.64907702010258,41.93681936071291,0 -87.648326676569,41.93688398334157,0 -87.64855252422248,41.93713437656878,0 -87.6490911986217,41.93712882083887,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5AF8BC3009F3EA9202EEF">
+			<name>Corner Restaurant</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64896520429703</longitude>
+				<latitude>41.93750471152888</latitude>
+				<altitude>183.0138365621701</altitude>
+				<heading>161.0790825756641</heading>
+				<tilt>0</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>200.3719225419627</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_100175E5E3A3EA9202F04</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64878556025232,41.93744381981822,0 -87.6490343080341,41.93775566583074,0 -87.64907821442434,41.9377563114816,0 -87.64906363853071,41.93744182116341,0 -87.64878556025232,41.93744381981822,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5BE9BCCB9E43EA9202EEF">
+			<name>Drive Thru</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.648348684835</longitude>
+				<latitude>41.93769298744642</latitude>
+				<altitude>183.2384173357175</altitude>
+				<heading>-0.8354851391428704</heading>
+				<tilt>6.473888386822755</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>271.4683046516802</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_99441429683EA9202F01</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64875353227183,41.93776834433525,0 -87.64852490232897,41.93747331667113,0 -87.64815162965253,41.93747809248953,0 -87.6483013670659,41.93762554037821,0 -87.64829787430145,41.93776076073657,0 -87.64875353227183,41.93776834433525,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5CC5D7B70843EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65075029904855</longitude>
+				<latitude>41.94801445933231</latitude>
+				<altitude>180.8797208815635</altitude>
+				<heading>-0.8354865388838391</heading>
+				<tilt>6.473995162921257</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>376.7810350130458</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65179666394751,41.94795916398622,0 -87.65178895413705,41.94778055794605,0 -87.6506764085335,41.94779708118205,0 -87.65068981168793,41.94797103694569,0 -87.65179666394751,41.94795916398622,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5D67997948D3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65338373258756</longitude>
+				<latitude>41.94890540640763</latitude>
+				<altitude>181.6195526682777</altitude>
+				<heading>-0.8354848055990147</heading>
+				<tilt>6.473862883216368</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>246.317294949622</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65355985326485,41.94895909861575,0 -87.65355485406322,41.94868968631273,0 -87.65329368288143,41.94869276257996,0 -87.65328623745937,41.94895747588551,0 -87.65355985326485,41.94895909861575,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5E98C00BF733EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65396247366962</longitude>
+				<latitude>41.94936245776239</latitude>
+				<altitude>181.4423624335878</altitude>
+				<heading>-0.8354841360964191</heading>
+				<tilt>6.473811797560185</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>195.9328791797816</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65425224452864,41.94937850884052,0 -87.65424658848364,41.949156503685,0 -87.65379599359959,41.94916030750263,0 -87.65380183205383,41.94938067777193,0 -87.65425224452864,41.94937850884052,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5F166656D7C3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65469928963495</longitude>
+				<latitude>41.94975944214124</latitude>
+				<altitude>181.3316685701912</altitude>
+				<heading>-0.8354843061174092</heading>
+				<tilt>6.473824756408527</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>208.7142127019251</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65499939237468,41.94971896808934,0 -87.65499555738796,41.94959638560346,0 -87.65455243378275,41.94960306817251,0 -87.65455315850522,41.94971068085507,0 -87.65499939237468,41.94971896808934,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="607BFCE21E23EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.66371668891249</longitude>
+				<latitude>41.94782396303475</latitude>
+				<altitude>183.0524585656146</altitude>
+				<heading>-0.8354858138508725</heading>
+				<tilt>6.473939835999535</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>322.2158438706902</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66390403884608,41.94757937354581,0 -87.66354028034571,41.94758245299143,0 -87.66349990251796,41.94793201525607,0 -87.66390749668666,41.94793026113995,0 -87.66390403884608,41.94757937354581,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="618434453913EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.66371668891249</longitude>
+				<latitude>41.94782396303475</latitude>
+				<altitude>183.0524585656146</altitude>
+				<heading>-0.8354858138508725</heading>
+				<tilt>6.473939835999535</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>322.2158438706902</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66389103980637,41.94753246056835,0 -87.66388553404897,41.94741995553249,0 -87.66357991006632,41.94742327053133,0 -87.66358559921511,41.94753435106941,0 -87.66389103980637,41.94753246056835,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="629E57FE3843EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65740312371646</longitude>
+				<latitude>41.94604526094965</latitude>
+				<altitude>184.5197573594477</altitude>
+				<heading>-0.8354863289331956</heading>
+				<tilt>6.473979126613851</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>360.9683264482373</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65744870299122,41.94616476603965,0 -87.65786530485693,41.94542562344132,0 -87.65763418621788,41.94543857220729,0 -87.65724985691055,41.94617033303098,0 -87.65744870299122,41.94616476603965,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="6339465F7C63EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65714853965498</longitude>
+				<latitude>41.94668001627686</latitude>
+				<altitude>184.2473834579136</altitude>
+				<heading>-0.8354863323779924</heading>
+				<tilt>6.473979404330679</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>361.2424479158653</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_34690A74D73EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65747808520223,41.9466962507563,0 -87.65746017556309,41.94634593786301,0 -87.65692538153532,41.94635809089161,0 -87.65693846902498,41.94669674777221,0 -87.65747808520223,41.9466962507563,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="64434C3679F3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65813401974758</longitude>
+				<latitude>41.94495223211116</latitude>
+				<altitude>183.8325866077139</altitude>
+				<heading>-0.8354837311570689</heading>
+				<tilt>6.473780915009071</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>165.4774440882466</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_9C464293883EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65805435948421,41.94479450119245,0 -87.65799157856021,41.94489868992974,0 -87.65812825877481,41.94494673246167,0 -87.6581901057653,41.94485916461186,0 -87.65805435948421,41.94479450119245,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="658103667C43EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65704116443578</longitude>
+				<latitude>41.94316276018764</latitude>
+				<altitude>183.1972391927647</altitude>
+				<heading>-0.8354873491110846</heading>
+				<tilt>6.474057041128312</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>437.8143756311329</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_9C464293883EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65773316036039,41.94310772264186,0 -87.65770983664119,41.94281666536646,0 -87.6566911448852,41.94278634965266,0 -87.65669599082645,41.94316910398753,0 -87.65773316036039,41.94310772264186,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="662D5E3AA8B3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.66183476767684</longitude>
+				<latitude>41.94015363645149</latitude>
+				<altitude>182.8616962055074</altitude>
+				<heading>-0.8354838079833145</heading>
+				<tilt>6.473786811106575</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>171.2939553579781</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_9C464293883EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66190303184902,41.94022425254057,0 -87.66189664168277,41.93989200869567,0 -87.66171235207364,41.93989589243716,0 -87.66171165636482,41.94023202816312,0 -87.66190303184902,41.94022425254057,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="671088CC9EA3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.66019694890066</longitude>
+				<latitude>41.94052867014344</latitude>
+				<altitude>182.7618707872651</altitude>
+				<heading>-0.8354848082825992</heading>
+				<tilt>6.4738631563629</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>246.5917177260417</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_9C464293883EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.66030098777256,41.94030110500414,0 -87.66004031889298,41.94028728824475,0 -87.66006110912095,41.94064381123025,0 -87.66031680358337,41.94063776642096,0 -87.66030098777256,41.94030110500414,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="6893DE6F16A3EA9202EEF">
+			<name>Drive Thru</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65936382306143</longitude>
+				<latitude>41.94023193397923</latitude>
+				<altitude>182.2636098187792</altitude>
+				<heading>-0.8354848148875323</heading>
+				<tilt>6.473863664664104</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>247.0931882657896</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_13D17D44CEB3EA9202F04</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65955916310125,41.93992857879868,0 -87.65910577194664,41.93993428545024,0 -87.65910753026762,41.94026903451082,0 -87.6595630750039,41.94026430901994,0 -87.65955916310125,41.93992857879868,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="69BD13A4C933EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.658640540674</longitude>
+				<latitude>41.93975814803891</latitude>
+				<altitude>181.9819006680251</altitude>
+				<heading>-0.8354851581623108</heading>
+				<tilt>6.473889877170749</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>272.9467805372406</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_FE62607C363EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65882572942363,41.93976262372143,0 -87.65881399821997,41.93948709135552,0 -87.65864462719624,41.93949275963872,0 -87.65865356519032,41.93961856614604,0 -87.65837728361841,41.93962140636859,0 -87.6583780897856,41.9397597169096,0 -87.65882572942363,41.93976262372143,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="6A22DE72B843EA9202EEF">
+			<name>Drive Thru</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65847134780306</longitude>
+				<latitude>41.9329269959239</latitude>
+				<altitude>182.2457217906612</altitude>
+				<heading>-0.8354840274242471</heading>
+				<tilt>6.473803600502791</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>187.8551381389116</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_062CD66DA43EA9202F06</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65858396339344,41.93300826050844,0 -87.65857154262841,41.93265541570938,0 -87.65803438150978,41.9326656331142,0 -87.65805436504577,41.93300993800953,0 -87.65858396339344,41.93300826050844,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="6B11D05A3933EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64943113054839</longitude>
+				<latitude>41.93577405332879</latitude>
+				<altitude>183.291413510806</altitude>
+				<heading>-0.8354845049735139</heading>
+				<tilt>6.473840046539359</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>223.8016246499683</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_FE62607C363EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64970532443428,41.93553284958653,0 -87.64923679928636,41.93553988361201,0 -87.64924469768992,41.93568837309498,0 -87.64970616599025,41.93567679649583,0 -87.64970532443428,41.93553284958653,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="6C29BDC54693EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.63977271432712</longitude>
+				<latitude>41.93395377602427</latitude>
+				<altitude>179.7743321943832</altitude>
+				<heading>-0.8354882861141028</heading>
+				<tilt>6.474128735345438</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>508.5293239881867</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64020321797214,41.93385474793141,0 -87.64020463813897,41.93343597263338,0 -87.63948702527921,41.93344759786993,0 -87.63950056715545,41.93386437536111,0 -87.64020321797214,41.93385474793141,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="6DDA58DBACA3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64003711552353</longitude>
+				<latitude>41.93528280965466</latitude>
+				<altitude>180.1788178053838</altitude>
+				<heading>-0.8354852077453586</heading>
+				<tilt>6.473893687595109</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>276.7076705197542</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64013913238713,41.93550360590172,0 -87.64014111587102,41.93497301328298,0 -87.6398302739012,41.93498495292647,0 -87.63985929554119,41.93550597418607,0 -87.64013913238713,41.93550360590172,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="6E1F77C082A3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64249543575427</longitude>
+				<latitude>41.94589174510713</latitude>
+				<altitude>179.3782144210515</altitude>
+				<heading>-0.8354854430992718</heading>
+				<tilt>6.473911536138345</tilt>
+				<gx:fovy>30.00000039057917</gx:fovy>
+				<range>294.3135604142299</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6426775594438,41.94579498107307,0 -87.64253766009028,41.94555547441048,0 -87.64196574900738,41.94573623722141,0 -87.64211365034289,41.9459925338582,0 -87.6426775594438,41.94579498107307,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="6F5A201E4593EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65324221272981</longitude>
+				<latitude>41.94767493195899</latitude>
+				<altitude>181.8123312701612</altitude>
+				<heading>2.409218969642644</heading>
+				<tilt>2.073394991653073</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>107.3875079344543</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_32A52861523EA9202F06</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65349184452334,41.94769482886,0 -87.65348982443972,41.9475099544613,0 -87.65325575022922,41.94751589717816,0 -87.65326237268677,41.94770166875271,0 -87.65349184452334,41.94769482886,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="70720DA63243EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65329448322318</longitude>
+				<latitude>41.94276275314453</latitude>
+				<altitude>184.4556898701368</altitude>
+				<heading>-1.692095870880796</heading>
+				<tilt>10.76072683934593</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>277.3886979217423</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_34690A74D73EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65336619388614,41.94283063338366,0 -87.65321231290997,41.94219229458711,0 -87.65304774007012,41.94226873528092,0 -87.65304156167782,41.94245288476084,0 -87.65289396819587,41.94250935845533,0 -87.65331659612075,41.94303570774883,0 -87.65336619388614,41.94283063338366,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="718D13D98583EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65450608316931</longitude>
+				<latitude>41.94215506404961</latitude>
+				<altitude>182.9310240663025</altitude>
+				<heading>-1.692093919602439</heading>
+				<tilt>10.76065331273934</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>233.5963854290094</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_FE62607C363EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65475093900747,41.94182690393534,0 -87.65429531658427,41.94182810636607,0 -87.65429981153035,41.94204250229944,0 -87.65476177754827,41.94203519075302,0 -87.65475093900747,41.94182690393534,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="729AF58F25D3EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6548462477809</longitude>
+				<latitude>41.94397867797094</latitude>
+				<altitude>184.3924098689058</altitude>
+				<heading>-1.692092476605929</heading>
+				<tilt>10.76059890169686</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>201.1894891817792</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_FE62607C363EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65482243456482,41.94387819092694,0 -87.65481544873019,41.94365162293805,0 -87.65471816112785,41.94365879524035,0 -87.65471960827773,41.94381759794273,0 -87.65482243456482,41.94387819092694,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="736573FE1F93EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6550566193356</longitude>
+				<latitude>41.94476804618611</latitude>
+				<altitude>184.0782516065555</altitude>
+				<heading>-1.692092125308038</heading>
+				<tilt>10.76058565265135</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>193.2984437037521</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_FE62607C363EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65506715876076,41.94455561391444,0 -87.65485084912464,41.9445597719571,0 -87.65485288072469,41.94463878659815,0 -87.65495117284775,41.94474466428245,0 -87.65513361502738,41.94467132152507,0 -87.65506715876076,41.94455561391444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="7421CB69B663EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64163607664533</longitude>
+				<latitude>41.93705573586711</latitude>
+				<altitude>180.7678874113687</altitude>
+				<heading>-1.692093854871836</heading>
+				<tilt>10.76065093895372</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>232.1833399064417</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64174527969361,41.93664847121573,0 -87.64149340255324,41.93665354811198,0 -87.6415125015905,41.93711881273727,0 -87.64176454398437,41.93710963331356,0 -87.64174527969361,41.93664847121573,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="75C479834D73EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65961891523786</longitude>
+				<latitude>41.95166966988149</latitude>
+				<altitude>183.949171905928</altitude>
+				<heading>-1.692094041090906</heading>
+				<tilt>10.76065775357052</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>236.2430586775008</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65974599821639,41.95140669065796,0 -87.65958140351377,41.95146104655092,0 -87.65939366912505,41.95146230208674,0 -87.65939128838511,41.95167118990888,0 -87.65966654019657,41.95166604964057,0 -87.65988207000431,41.95157263296577,0 -87.65974599821639,41.95140669065796,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="76918FC3DAA3EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65950756014163</longitude>
+				<latitude>41.95175905909217</latitude>
+				<altitude>184.0342987510143</altitude>
+				<heading>-1.692088832504947</heading>
+				<tilt>10.76046151264105</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>119.3621798772801</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65966950977845,41.9518173833638,0 -87.65961816651058,41.95169943896889,0 -87.65939787250876,41.95169670753783,0 -87.65940038770287,41.95182771608131,0 -87.65966950977845,41.9518173833638,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="7793251B6223EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65712141915553</longitude>
+				<latitude>41.95048281223276</latitude>
+				<altitude>184.8407553859746</altitude>
+				<heading>-1.692106024815768</heading>
+				<tilt>10.76110929074198</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>505.1785848039435</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65700229986555,41.95097831636128,0 -87.65692447480916,41.94944059422037,0 -87.6567154887511,41.94944916099981,0 -87.65676300861757,41.95098824859245,0 -87.65700229986555,41.95097831636128,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="78B051241753EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65648140953284</longitude>
+				<latitude>41.94494099665645</latitude>
+				<altitude>183.2352609467473</altitude>
+				<heading>-1.692090286634805</heading>
+				<tilt>10.76051635691238</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>152.0279814981586</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65656275362304,41.94471516824744,0 -87.65630537088782,41.9447170113741,0 -87.65632362523353,41.94488458228242,0 -87.65656851956363,41.94487929994531,0 -87.65656275362304,41.94471516824744,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="794BDA44DB03EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64902664288297</longitude>
+				<latitude>41.93878610668513</latitude>
+				<altitude>183.0859377760765</altitude>
+				<heading>-1.692090840702402</heading>
+				<tilt>10.7605372985837</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>164.5013426688092</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.6491085187336,41.93864084223301,0 -87.64865066874378,41.93864075323221,0 -87.64865523209667,41.93881123117303,0 -87.64911054949498,41.93880599039093,0 -87.6491085187336,41.93864084223301,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="7ABC9E1BC933EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.64147414373146</longitude>
+				<latitude>41.93620472665621</latitude>
+				<altitude>179.9722304003328</altitude>
+				<heading>-1.692091866703125</heading>
+				<tilt>10.76057599681137</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>187.55037588493</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.64172917308525,41.93615144827341,0 -87.64172474335749,41.93599887523742,0 -87.64137373078991,41.93600379053672,0 -87.6413811450909,41.93615574252282,0 -87.64172917308525,41.93615144827341,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="7B61BAD34E73EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65123536959899</longitude>
+				<latitude>41.9471813419006</latitude>
+				<altitude>180.6184885640819</altitude>
+				<heading>-1.692092547668903</heading>
+				<tilt>10.76060153559912</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>202.7617184567499</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_901C5DEDF03EA9202F00</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65133064275705,41.94721278785052,0 -87.65131596480879,41.94695215566379,0 -87.65101936933728,41.94697501520505,0 -87.65102405998589,41.94720862489367,0 -87.65133064275705,41.94721278785052,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="7CD7BD542483EA9202EEF">
+			<name>Parking Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65458939896804</longitude>
+				<latitude>41.946257726857</latitude>
+				<altitude>206.5958328316562</altitude>
+				<heading>-1.492313725731017</heading>
+				<tilt>24.44813263953718</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>163.6019706920524</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0AD54492513EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65502481331784,41.94625271266764,0 -87.65486155556862,41.94611306550165,0 -87.65442160609372,41.94611483007247,0 -87.65442981957253,41.94626995330822,0 -87.65502481331784,41.94625271266764,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="7D7750423873EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.6548152189181</longitude>
+				<latitude>41.94545037876271</latitude>
+				<altitude>189.1316099755477</altitude>
+				<heading>11.99841486050463</heading>
+				<tilt>47.42301691491244</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>100.6579499043437</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_34690A74D73EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65483431315887,41.94528716356314,0 -87.65463513788117,41.94540033287657,0 -87.65468293963632,41.9455189886037,0 -87.65492131450929,41.94540326475586,0 -87.65483431315887,41.94528716356314,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="7E277B7EFB43EA9202EEF">
+			<name>Empty Lot</name>
+			<snippet></snippet>
+			<LookAt>
+				<longitude>-87.65686679415808</longitude>
+				<latitude>41.94721230033103</latitude>
+				<altitude>183.8982007165577</altitude>
+				<heading>11.99761151943974</heading>
+				<tilt>47.42431377548755</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>296.4975160691029</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_34690A74D73EA9202F03</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-87.65711046507215,41.94708050591373,0 -87.6572307960046,41.94672189537801,0 -87.65701390232245,41.94672003224127,0 -87.65692177803328,41.94703639538028,0 -87.65711046507215,41.94708050591373,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

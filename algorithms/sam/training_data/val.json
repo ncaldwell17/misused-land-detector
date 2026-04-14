@@ -1,0 +1,726 @@
+[
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97375.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97375.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67255_97378.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67255_97378.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67241_97378.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67241_97378.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67237_97365.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67237_97365.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67248_97378.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67248_97378.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67240_97360.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67240_97360.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67248_97375.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67248_97375.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67237_97360.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67237_97360.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67240_97377.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67240_97377.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67247_97368.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67247_97368.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67240_97359.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67240_97359.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67245_97374.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67245_97374.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67237_97363.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67237_97363.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67238_97361.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67238_97361.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97357.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97357.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67246_97373.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67246_97373.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67244_97372.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67244_97372.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67238_97368.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67238_97368.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67247_97364.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67247_97364.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67240_97364.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67240_97364.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67249_97378.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67249_97378.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67237_97362.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67237_97362.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67243_97375.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67243_97375.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67246_97364.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67246_97364.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67246_97371.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67246_97371.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67239_97362.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67239_97362.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67247_97365.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67247_97365.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67254_97377.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67254_97377.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67255_97377.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67255_97377.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67245_97377.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67245_97377.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97369.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97369.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67241_97360.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67241_97360.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67253_97378.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67253_97378.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67246_97362.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67246_97362.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67255_97374.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67255_97374.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67241_97362.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67241_97362.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67235_97363.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67235_97363.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67244_97364.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67244_97364.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67249_97372.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67249_97372.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97371.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97371.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67248_97371.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67248_97371.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67255_97376.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67255_97376.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97360.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97360.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67236_97365.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67236_97365.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67252_97368.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67252_97368.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97378.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97378.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97370.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97370.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67239_97360.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67239_97360.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67236_97367.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67236_97367.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67236_97368.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67236_97368.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67248_97373.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67248_97373.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67239_97357.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67239_97357.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67253_97377.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67253_97377.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67239_97368.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67239_97368.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67240_97372.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67240_97372.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97373.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97373.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67243_97365.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67243_97365.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67244_97362.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67244_97362.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67236_97364.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67236_97364.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67240_97358.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67240_97358.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67233_97326.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67233_97326.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67239_97319.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67239_97319.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97334.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97334.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67245_97336.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67245_97336.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67238_97330.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67238_97330.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97339.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97339.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97333.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97333.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67234_97324.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67234_97324.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97316.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97316.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67238_97331.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67238_97331.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97337.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97337.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97322.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97322.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67234_97325.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67234_97325.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67243_97322.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67243_97322.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97338.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97338.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67232_97315.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67232_97315.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67243_97338.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67243_97338.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67243_97323.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67243_97323.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67238_97314.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67238_97314.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67241_97321.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67241_97321.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67245_97339.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67245_97339.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67235_97321.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67235_97321.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67239_97329.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67239_97329.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97340.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97340.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97323.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97323.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67241_97337.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67241_97337.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97327.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97327.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67235_97315.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67235_97315.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67241_97314.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67241_97314.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67232_97320.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67232_97320.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67241_97325.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67241_97325.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67240_97327.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67240_97327.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67235_97333.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67235_97333.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67235_97320.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67235_97320.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67233_97325.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67233_97325.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67232_97321.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67232_97321.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67232_97322.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67232_97322.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67239_97330.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67239_97330.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67241_97322.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67241_97322.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67233_97324.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67233_97324.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67240_97337.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67240_97337.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97319.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97319.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97333.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97333.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97317.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97317.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67233_97328.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67233_97328.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97332.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97332.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67234_97317.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67234_97317.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67239_97339.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67239_97339.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67240_97323.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67240_97323.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67240_97338.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67240_97338.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67233_97314.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67233_97314.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67235_97322.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67235_97322.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67230_97308.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67230_97308.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97299.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97299.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67232_97311.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67232_97311.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67233_97293.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67233_97293.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67228_97295.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67228_97295.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67233_97290.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67233_97290.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67235_97289.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67235_97289.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67238_97314.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67238_97314.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67239_97312.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67239_97312.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67225_97299.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67225_97299.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67239_97314.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67239_97314.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67238_97296.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67238_97296.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67231_97301.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67231_97301.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97308.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97308.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67221_97299.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67221_97299.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67223_97297.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67223_97297.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97290.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97290.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67233_97289.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67233_97289.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67231_97303.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67231_97303.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67237_97297.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67237_97297.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67224_97293.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67224_97293.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67233_97297.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67233_97297.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67226_97307.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67226_97307.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67236_97307.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67236_97307.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67235_97292.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67235_97292.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67221_97298.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67221_97298.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67230_97307.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67230_97307.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67232_97306.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67232_97306.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67232_97313.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67232_97313.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67225_97297.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67225_97297.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67233_97298.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67233_97298.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67240_97302.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67240_97302.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67240_97310.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67240_97310.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67232_97302.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67232_97302.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97302.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97302.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67228_97290.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67228_97290.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67239_97303.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67239_97303.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67232_97304.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67232_97304.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67240_97305.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67240_97305.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67228_97293.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67228_97293.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67218_97293.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67218_97293.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67231_97292.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67231_97292.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67238_97301.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67238_97301.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67234_97312.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67234_97312.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97304.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97304.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67234_97294.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67234_97294.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67240_97309.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67240_97309.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97293.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97293.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67237_97304.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67237_97304.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67220_97295.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67220_97295.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67238_97308.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67238_97308.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67236_97291.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67236_97291.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67230_97290.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67230_97290.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97303.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97303.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67225_97293.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67225_97293.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67220_97297.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67220_97297.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67220_97298.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67220_97298.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67234_97296.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67234_97296.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67238_97302.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67238_97302.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67224_97299.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67224_97299.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67237_97294.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67237_97294.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67225_97306.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67225_97306.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67227_97299.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67227_97299.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97306.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97306.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67230_97296.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67230_97296.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67231_97290.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67231_97290.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67220_97294.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67220_97294.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67226_97297.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67226_97297.png"
+  },
+  {
+    "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67239_97311.png",
+    "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67239_97311.png"
+  }
+]

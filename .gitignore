@@ -1,0 +1,14 @@
+algorithms/sam/checkpoints/*.pt
+algorithms/sam/checkpoints/finetuned/
+.env
+.DS_Store
+.idea
+__pycache__
+output/*
+!output/*/
+output/*/*
+!output/*/training_data/
+output/*/training_data/*
+!output/*/training_data/*.kml
+colab_data.zip
+*.zip
