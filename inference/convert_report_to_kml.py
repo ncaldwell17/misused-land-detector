@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import json
+import math
 import os
 import re
 import sys
@@ -9,6 +10,13 @@ from typing import Any
 import xml.etree.ElementTree as ET
 
 from dotenv import load_dotenv
+from shapely.geometry import GeometryCollection, MultiPolygon, Polygon
+from shapely.ops import transform, unary_union
+
+# Ensure project root is on sys.path so `utils` resolves.
+_PROJECT_ROOT = str(Path(__file__).resolve().parents[1])
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
 
 from utils import (
     get_detection_report_path_for_ward,
@@ -79,8 +87,23 @@ def tile_bounds_from_result(result: dict[str, Any], zoom: int) -> dict[str, floa
     return tile_to_bounds(tile_x, tile_y, zoom)
 
 
+def _get_merge_distance_meters() -> float:
+    raw = os.getenv("KML_MERGE_DISTANCE_METERS", "6.0").strip() or "6.0"
+    try:
+        value = float(raw)
+    except ValueError as exc:
+        raise ValueError(
+            f"Invalid KML_MERGE_DISTANCE_METERS value {raw!r}; expected a non-negative float."
+        ) from exc
+    if value < 0:
+        raise ValueError("KML_MERGE_DISTANCE_METERS must be non-negative.")
+    return value
+
+
 def kml_color_for_label(label: str) -> str:
     # KML color format is aabbggrr.
+    if label == "misused_land":
+        return "ff0000ff"  # red
     if label == "surface_parking":
         return "ff0000ff"  # red
     if label == "vacant_lot":
@@ -88,16 +111,70 @@ def kml_color_for_label(label: str) -> str:
     return "ffffffff"  # white fallback
 
 
-def ensure_closed(coords: list[tuple[float, float]]) -> list[tuple[float, float]]:
-    if not coords:
-        return coords
-    if coords[0] != coords[-1]:
-        return coords + [coords[0]]
-    return coords
+def _extract_polygons(geom: Polygon | MultiPolygon | GeometryCollection) -> list[Polygon]:
+    if geom.is_empty:
+        return []
+    if isinstance(geom, Polygon):
+        return [geom]
+    if isinstance(geom, MultiPolygon):
+        return [poly for poly in geom.geoms if not poly.is_empty]
+    if isinstance(geom, GeometryCollection):
+        polygons: list[Polygon] = []
+        for sub in geom.geoms:
+            if isinstance(sub, (Polygon, MultiPolygon, GeometryCollection)):
+                polygons.extend(_extract_polygons(sub))
+        return polygons
+    return []
+
+
+def _merge_polygons_by_label(
+    polygons_by_label: dict[str, list[Polygon]],
+    merge_distance_meters: float,
+) -> dict[str, list[Polygon]]:
+    merged: dict[str, list[Polygon]] = {}
+    meters_per_degree_lat = 111_320.0
+
+    for label, polygons in polygons_by_label.items():
+        if not polygons:
+            merged[label] = []
+            continue
+
+        mean_lat = sum(poly.centroid.y for poly in polygons) / len(polygons)
+        meters_per_degree_lon = max(
+            1e-6, meters_per_degree_lat * math.cos(math.radians(mean_lat))
+        )
+
+        def _to_local(x: float, y: float, z: float | None = None):
+            return (x * meters_per_degree_lon, y * meters_per_degree_lat)
+
+        def _to_geo(x: float, y: float, z: float | None = None):
+            return (x / meters_per_degree_lon, y / meters_per_degree_lat)
+
+        local_polygons = [transform(_to_local, poly) for poly in polygons]
+
+        if merge_distance_meters > 0:
+            expanded = [poly.buffer(merge_distance_meters) for poly in local_polygons]
+            merged_local = unary_union(expanded).buffer(-merge_distance_meters)
+        else:
+            merged_local = unary_union(local_polygons)
+
+        merged_polygons: list[Polygon] = []
+        for poly_local in _extract_polygons(merged_local):
+            poly_geo = transform(_to_geo, poly_local)
+            if not poly_geo.is_valid:
+                poly_geo = poly_geo.buffer(0)
+            if poly_geo.is_empty:
+                continue
+            merged_polygons.extend(_extract_polygons(poly_geo))
+
+        merged[label] = merged_polygons
+
+    return merged
 
 
 def convert_report_to_kml(report_path: Path, output_kml_path: Path, zoom: int) -> tuple[int, int]:
     results = load_report_results(report_path)
+    merge_distance_meters = _get_merge_distance_meters()
 
     ns = "http://www.opengis.net/kml/2.2"
     ET.register_namespace("", ns)
@@ -105,7 +182,7 @@ def convert_report_to_kml(report_path: Path, output_kml_path: Path, zoom: int) -
     doc = ET.SubElement(kml, f"{{{ns}}}Document")
 
     # Shared styles
-    for style_id, label in (("surface_parking_style", "surface_parking"), ("vacant_lot_style", "vacant_lot")):
+    for style_id, label in (("misused_land_style", "misused_land"), ("surface_parking_style", "surface_parking"), ("vacant_lot_style", "vacant_lot")):
         style = ET.SubElement(doc, f"{{{ns}}}Style", id=style_id)
         line_style = ET.SubElement(style, f"{{{ns}}}LineStyle")
         ET.SubElement(line_style, f"{{{ns}}}color").text = kml_color_for_label(label)
@@ -117,6 +194,11 @@ def convert_report_to_kml(report_path: Path, output_kml_path: Path, zoom: int) -
 
     placemark_count = 0
     skipped_bounds_count = 0
+    polygons_by_label: dict[str, list[Polygon]] = {
+        "misused_land": [],
+        "surface_parking": [],
+        "vacant_lot": [],
+    }
 
     for result in results:
         detections = result.get("detections")
@@ -139,10 +221,10 @@ def convert_report_to_kml(report_path: Path, output_kml_path: Path, zoom: int) -
                 continue
             label = det.get("label")
             polygon = det.get("polygon")
-            if label not in {"surface_parking", "vacant_lot"} or not isinstance(polygon, list):
+            if label not in {"misused_land", "surface_parking", "vacant_lot"} or not isinstance(polygon, list):
                 continue
 
-            lat_lng_coords: list[tuple[float, float]] = []
+            lng_lat_coords: list[tuple[float, float]] = []
             valid_polygon = True
             for point in polygon:
                 if (
@@ -161,15 +243,38 @@ def convert_report_to_kml(report_path: Path, output_kml_path: Path, zoom: int) -
                     max_lng=max_lng,
                     max_lat=max_lat,
                 )
-                lat_lng_coords.append((lat, lng))
-            if not valid_polygon or len(lat_lng_coords) < 3:
+                lng_lat_coords.append((lng, lat))
+            if not valid_polygon or len(lng_lat_coords) < 3:
                 continue
 
-            lat_lng_coords = ensure_closed(lat_lng_coords)
+            if lng_lat_coords[0] != lng_lat_coords[-1]:
+                lng_lat_coords.append(lng_lat_coords[0])
+
+            try:
+                poly = Polygon(lng_lat_coords)
+            except Exception:
+                continue
+            if not poly.is_valid:
+                poly = poly.buffer(0)
+            if poly.is_empty:
+                continue
+
+            polygons_by_label[label].append(poly)
+
+    merged_by_label = _merge_polygons_by_label(
+        polygons_by_label,
+        merge_distance_meters=merge_distance_meters,
+    )
+
+    for label, polygons in merged_by_label.items():
+        for poly in polygons:
+            exterior = list(poly.exterior.coords)
+            if len(exterior) < 4:
+                continue
 
             placemark = ET.SubElement(doc, f"{{{ns}}}Placemark")
             ET.SubElement(placemark, f"{{{ns}}}name").text = label
-            style_id = "surface_parking_style" if label == "surface_parking" else "vacant_lot_style"
+            style_id = f"{label}_style"
             ET.SubElement(placemark, f"{{{ns}}}styleUrl").text = f"#{style_id}"
 
             polygon_el = ET.SubElement(placemark, f"{{{ns}}}Polygon")
@@ -177,7 +282,9 @@ def convert_report_to_kml(report_path: Path, output_kml_path: Path, zoom: int) -
             outer = ET.SubElement(polygon_el, f"{{{ns}}}outerBoundaryIs")
             ring = ET.SubElement(outer, f"{{{ns}}}LinearRing")
             coordinates = ET.SubElement(ring, f"{{{ns}}}coordinates")
-            coordinates.text = " ".join(f"{lng:.8f},{lat:.8f},0" for lat, lng in lat_lng_coords)
+            coordinates.text = " ".join(
+                f"{lng:.8f},{lat:.8f},0" for lng, lat in exterior
+            )
             placemark_count += 1
 
     output_kml_path.parent.mkdir(parents=True, exist_ok=True)

@@ -2,6 +2,5 @@ from typing import Literal, TypedDict
 
 
 class Detection(TypedDict):
-    label: Literal["surface_parking", "vacant_lot"]
+    label: Literal["misused_land"]
     polygon: list[list[float]]
-

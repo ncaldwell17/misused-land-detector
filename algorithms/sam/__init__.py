@@ -7,17 +7,14 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 from PIL import Image
-from skimage import measure
 
 from algorithms import Detection
+from algorithms.sam.postprocessing import (
+    mask_to_polygons,
+    postprocess_mask,
+    threshold_mask,
+)
 from algorithms.sam.training.model import SAM2SegmentationModel
-
-# Contours smaller than this (in pixels²) are discarded as noise.
-MIN_CONTOUR_AREA_PX2 = 1200.0
-# Polygons are simplified with this tolerance (Douglas-Peucker, in pixels).
-SIMPLIFY_TOLERANCE_PX = 3.0
-# Aspect-ratio threshold: above this → surface_parking, else → vacant_lot.
-PARKING_ASPECT_RATIO = 1.8
 
 _model: SAM2SegmentationModel | None = None
 _device: torch.device | None = None
@@ -40,12 +37,11 @@ def _get_model() -> tuple[SAM2SegmentationModel, torch.device]:
 
     project_root = Path(__file__).resolve().parents[2]
 
+    model_name = os.getenv("SAM2_MODEL_NAME", "sam2_hiera_tiny").strip() or "sam2_hiera_tiny"
     checkpoint_path = Path(
-        os.getenv("SAM2_CHECKPOINT", "algorithms/sam/checkpoints/sam2_hiera_small.pt")
+        os.getenv("SAM2_CHECKPOINT", f"algorithms/sam/checkpoints/{model_name}.pt")
     )
-    model_cfg_name = (
-        os.getenv("SAM2_MODEL_CFG", "sam2_hiera_small").strip() or "sam2_hiera_small"
-    )
+    model_cfg_name = os.getenv("SAM2_MODEL_CFG", model_name).strip() or model_name
     train_output_dir = Path(
         os.getenv("TRAIN_OUTPUT_DIR", "algorithms/sam/checkpoints/finetuned/")
     )
@@ -81,46 +77,6 @@ def _get_model() -> tuple[SAM2SegmentationModel, torch.device]:
     return _model, _device
 
 
-def _mask_to_polygons(mask: np.ndarray) -> list[list[list[float]]]:
-    """Convert a binary mask to a list of simplified polygons via contour tracing."""
-    contours = measure.find_contours(mask, level=0.5)
-    polygons: list[list[list[float]]] = []
-
-    for contour in contours:
-        # find_contours returns (row, col) — flip to (x, y).
-        xy = contour[:, ::-1]
-
-        # Shoelace area for filtering small contours.
-        x, y = xy[:, 0], xy[:, 1]
-        area = 0.5 * abs(float(np.sum(x[:-1] * y[1:] - x[1:] * y[:-1])))
-        if area < MIN_CONTOUR_AREA_PX2:
-            continue
-
-        # Douglas-Peucker simplification via skimage.
-        simplified = measure.approximate_polygon(xy, tolerance=SIMPLIFY_TOLERANCE_PX)
-        if len(simplified) < 4:
-            continue
-
-        polygons.append([[float(pt[0]), float(pt[1])] for pt in simplified])
-
-    return polygons
-
-
-def _classify_polygon(polygon: list[list[float]]) -> str:
-    """Heuristic label: rectangular shapes → surface_parking, else → vacant_lot."""
-    xs = [p[0] for p in polygon]
-    ys = [p[1] for p in polygon]
-    width = max(xs) - min(xs)
-    height = max(ys) - min(ys)
-    short = min(width, height)
-    long = max(width, height)
-    aspect = long / short if short > 0 else float("inf")
-
-    if aspect <= PARKING_ASPECT_RATIO and len(polygon) <= 8:
-        return "surface_parking"
-    return "vacant_lot"
-
-
 def detect(image_path: str) -> list[Detection]:
     model, device = _get_model()
     image_size = int(model.image_size)
@@ -149,13 +105,10 @@ def detect(image_path: str) -> list[Detection]:
         probs = F.interpolate(
             probs, size=(h, w), mode="bilinear", align_corners=False
         )
-        pred_mask = (probs >= 0.5).to(torch.uint8).squeeze().cpu().numpy()
+        probs_np = probs.squeeze().cpu().numpy()
 
-    polygons = _mask_to_polygons(pred_mask)
+    raw_mask = threshold_mask(probs_np)
+    pred_mask = postprocess_mask(raw_mask)
+    polygons = mask_to_polygons(pred_mask)
 
-    detections: list[Detection] = []
-    for polygon in polygons:
-        label = _classify_polygon(polygon)
-        detections.append({"label": label, "polygon": polygon})
-
-    return detections
+    return [{"label": "misused_land", "polygon": p} for p in polygons]

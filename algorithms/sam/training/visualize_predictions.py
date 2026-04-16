@@ -10,9 +10,10 @@ import torch
 import torch.nn.functional as F
 from dotenv import load_dotenv
 from PIL import Image
-import cv2
-from scipy import ndimage
 
+import cv2
+
+from algorithms.sam.postprocessing import mask_to_polygons, postprocess_mask, threshold_mask
 from algorithms.sam.training.model import SAM2SegmentationModel
 
 load_dotenv()
@@ -150,32 +151,17 @@ def main() -> int:
             logits = sam_model(image_tensor)
             probs = torch.sigmoid(logits)
             probs = F.interpolate(probs, size=(h, w), mode="bilinear", align_corners=False)
-            raw_mask = (probs >= 0.5).to(torch.uint8).squeeze(0).squeeze(0).cpu().numpy()
+            probs_np = probs.squeeze(0).squeeze(0).cpu().numpy()
 
-            # Post-process: morphological close to bridge small gaps,
-            # then fill holes to produce solid shapes.
-            struct = ndimage.generate_binary_structure(2, 2)
-            closed = ndimage.binary_closing(raw_mask, structure=struct, iterations=3).astype(np.uint8)
-            filled = ndimage.binary_fill_holes(closed).astype(np.uint8)
+            raw_mask = threshold_mask(probs_np)
+            clean_mask = postprocess_mask(raw_mask)
+            polygons = mask_to_polygons(clean_mask)
 
-            # Remove connected components smaller than min_area_px.
-            # At zoom 18 / ~41.8°N, each pixel ≈ 0.6m × 0.6m ≈ 4 sq ft.
-            sq_ft_per_px = 4.0
-            min_area_sqft = float(os.getenv("VIZ_MIN_AREA_SQFT", "500"))
-            min_area_px = int(min_area_sqft / sq_ft_per_px)
-
-            labeled, num_features = ndimage.label(filled)
-            pred_mask = np.zeros_like(filled)
-            for comp_id in range(1, num_features + 1):
-                component = (labeled == comp_id).astype(np.uint8)
-                if component.sum() < min_area_px:
-                    continue
-                # Replace each blob with its minimum-area rotated rectangle
-                contours, _ = cv2.findContours(component, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-                for contour in contours:
-                    rect = cv2.minAreaRect(contour)
-                    box = cv2.boxPoints(rect).astype(np.int32)
-                    cv2.fillPoly(pred_mask, [box], 1)
+            # Rasterize polygons back into a mask for IoU and visualization.
+            pred_mask = np.zeros((h, w), dtype=np.uint8)
+            for poly in polygons:
+                pts = np.array(poly, dtype=np.int32)
+                cv2.fillPoly(pred_mask, [pts], 1)
 
             intersection = np.logical_and(pred_mask == 1, gt_mask == 1).sum()
             union = np.logical_or(pred_mask == 1, gt_mask == 1).sum()

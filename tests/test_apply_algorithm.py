@@ -7,7 +7,7 @@ import time
 
 from dotenv import load_dotenv
 
-from apply_algorithm import load_detect_function
+from inference.apply_algorithm import load_detect_function
 from utils import (
     get_detection_report_path_for_ward,
     get_required_env,

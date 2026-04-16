@@ -1,0 +1,1944 @@
+{
+  "version": 1,
+  "created_utc": "2026-04-15T03:35:17.650641+00:00",
+  "seed": 42,
+  "positive_val": [
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67252_97368.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67252_97368.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67263_97493.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67263_97493.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67264_97458.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67264_97458.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67232_97322.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67232_97322.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67272_97501.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67272_97501.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67271_97504.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67271_97504.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67265_97478.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67265_97478.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67264_97474.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67264_97474.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67233_97325.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67233_97325.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67265_97453.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67265_97453.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67245_97336.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67245_97336.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67231_97290.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67231_97290.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67274_97469.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67274_97469.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67267_97512.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67267_97512.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67240_97364.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67240_97364.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67271_97469.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67271_97469.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67266_97450.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67266_97450.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67270_97487.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67270_97487.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67269_97489.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67269_97489.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67263_97489.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67263_97489.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67269_97512.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67269_97512.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67273_97449.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67273_97449.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67239_97362.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67239_97362.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67268_97493.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67268_97493.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67248_97378.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67248_97378.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67259_97482.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67259_97482.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97340.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97340.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67236_97368.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67236_97368.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67243_97338.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67243_97338.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67220_97298.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67220_97298.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67276_97468.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67276_97468.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67262_97488.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67262_97488.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67285_97496.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67285_97496.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67247_97364.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67247_97364.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67262_97471.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67262_97471.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67237_97297.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67237_97297.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67266_97505.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67266_97505.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97332.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97332.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67233_97289.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67233_97289.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67261_97477.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67261_97477.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67242_97338.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67242_97338.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97303.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97303.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67280_97496.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67280_97496.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97302.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97302.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67273_97496.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67273_97496.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67265_97474.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67265_97474.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67239_97339.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67239_97339.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67266_97439.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67266_97439.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67224_97299.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67224_97299.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67238_97308.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67238_97308.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67267_97465.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67267_97465.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67260_97484.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67260_97484.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67273_97481.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67273_97481.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67270_97477.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67270_97477.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67247_97365.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67247_97365.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67258_97497.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67258_97497.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67262_97485.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67262_97485.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67241_97325.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67241_97325.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67270_97463.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67270_97463.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67283_97489.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67283_97489.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67262_97500.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67262_97500.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67272_97482.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67272_97482.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67264_97472.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67264_97472.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67290_97502.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67290_97502.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67284_97489.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67284_97489.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67249_97372.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67249_97372.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67246_97362.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67246_97362.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67274_97454.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67274_97454.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67237_97363.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67237_97363.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67262_97451.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67262_97451.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67243_97323.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67243_97323.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67264_97470.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67264_97470.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67261_97486.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67261_97486.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97373.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97373.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67262_97496.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67262_97496.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67271_97493.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67271_97493.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67235_97289.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67235_97289.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67237_97304.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67237_97304.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67266_97470.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67266_97470.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67231_97303.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67231_97303.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67221_97298.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67221_97298.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67283_97497.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67283_97497.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67242_97360.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67242_97360.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67271_97444.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67271_97444.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67261_97446.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67261_97446.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67280_97502.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67280_97502.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67274_97452.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67274_97452.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67266_97449.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67266_97449.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67233_97326.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67233_97326.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67266_97492.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67266_97492.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67218_97293.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67218_97293.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97333.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97333.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67236_97367.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67236_97367.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67268_97503.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67268_97503.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67255_97377.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67255_97377.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67241_97322.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67241_97322.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67259_97485.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67259_97485.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67268_97475.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67268_97475.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67229_97306.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67229_97306.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67234_97296.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67234_97296.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67282_97496.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67282_97496.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97319.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97319.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67261_97454.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67261_97454.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67239_97311.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67239_97311.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67238_97331.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67238_97331.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67241_97378.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67241_97378.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67232_97304.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67232_97304.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67234_97324.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67234_97324.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67276_97500.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67276_97500.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67262_97465.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67262_97465.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67257_97491.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67257_97491.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/tile_67230_97290.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_49/tiles/masks/tile_67230_97290.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67262_97438.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67262_97438.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/tile_67276_97493.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_4/tiles/masks/tile_67276_97493.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67269_97513.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67269_97513.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67266_97498.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67266_97498.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/tile_67261_97459.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_3/tiles/masks/tile_67261_97459.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/tile_67237_97360.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_44/tiles/masks/tile_67237_97360.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67244_97316.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67244_97316.png"
+    },
+    {
+      "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/tile_67238_97330.png",
+      "mask": "/Users/ncg/Desktop/misused-land-detector/output/ward_48/tiles/masks/tile_67238_97330.png"
+    }
+  ],
+  "hard_negative": {
+    "ward_number": "43",
+    "park": [
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67264_97392.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.836594,
+          "gray_frac": 0.009417,
+          "bright_frac": 0.063147,
+          "edge_density": 0.007053,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67263_97389.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.8299,
+          "gray_frac": 0.083162,
+          "bright_frac": 0.027139,
+          "edge_density": 0.017849,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67263_97390.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.712527,
+          "gray_frac": 0.087004,
+          "bright_frac": 0.068901,
+          "edge_density": 0.030098,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67261_97395.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.682944,
+          "gray_frac": 0.063037,
+          "bright_frac": 0.034202,
+          "edge_density": 0.101813,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67256_97382.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.686782,
+          "gray_frac": 0.089729,
+          "bright_frac": 0.020879,
+          "edge_density": 0.06483,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67266_97404.png",
+        "features": {
+          "water_frac": 0.009128,
+          "vegetation_frac": 0.700879,
+          "gray_frac": 0.132864,
+          "bright_frac": 0.043435,
+          "edge_density": 0.042485,
+          "border_water_frac": 0.009766,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67256_97383.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.64002,
+          "gray_frac": 0.064536,
+          "bright_frac": 0.02208,
+          "edge_density": 0.065967,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67262_97387.png",
+        "features": {
+          "water_frac": 0.003679,
+          "vegetation_frac": 0.657629,
+          "gray_frac": 0.109404,
+          "bright_frac": 0.04759,
+          "edge_density": 0.05748,
+          "border_water_frac": 0.007031,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67266_97398.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.620303,
+          "gray_frac": 0.030635,
+          "bright_frac": 0.102412,
+          "edge_density": 0.046973,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67262_97396.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.624502,
+          "gray_frac": 0.065925,
+          "bright_frac": 0.042456,
+          "edge_density": 0.088598,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67262_97397.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.627966,
+          "gray_frac": 0.114834,
+          "bright_frac": 0.053611,
+          "edge_density": 0.103102,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67261_97396.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.625447,
+          "gray_frac": 0.116599,
+          "bright_frac": 0.041208,
+          "edge_density": 0.094188,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67263_97391.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.585261,
+          "gray_frac": 0.034707,
+          "bright_frac": 0.134336,
+          "edge_density": 0.039552,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67257_97382.png",
+        "features": {
+          "water_frac": 0.00179,
+          "vegetation_frac": 0.605076,
+          "gray_frac": 0.109036,
+          "bright_frac": 0.049502,
+          "edge_density": 0.092466,
+          "border_water_frac": 0.005078,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67257_97383.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.605481,
+          "gray_frac": 0.119543,
+          "bright_frac": 0.072532,
+          "edge_density": 0.098235,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67262_97395.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.573123,
+          "gray_frac": 0.053792,
+          "bright_frac": 0.051084,
+          "edge_density": 0.103999,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67264_97393.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.574656,
+          "gray_frac": 0.033979,
+          "bright_frac": 0.152266,
+          "edge_density": 0.018865,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97395.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.595322,
+          "gray_frac": 0.122039,
+          "bright_frac": 0.073257,
+          "edge_density": 0.11659,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67261_97394.png",
+        "features": {
+          "water_frac": 0.000293,
+          "vegetation_frac": 0.588716,
+          "gray_frac": 0.113489,
+          "bright_frac": 0.037048,
+          "edge_density": 0.115251,
+          "border_water_frac": 0.000781,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67256_97381.png",
+        "features": {
+          "water_frac": 0.001721,
+          "vegetation_frac": 0.595474,
+          "gray_frac": 0.142488,
+          "bright_frac": 0.031047,
+          "edge_density": 0.081163,
+          "border_water_frac": 0.001953,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67265_97400.png",
+        "features": {
+          "water_frac": 0.004028,
+          "vegetation_frac": 0.585771,
+          "gray_frac": 0.212007,
+          "bright_frac": 0.040425,
+          "edge_density": 0.059172,
+          "border_water_frac": 0.003125,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67266_97405.png",
+        "features": {
+          "water_frac": 0.006411,
+          "vegetation_frac": 0.582815,
+          "gray_frac": 0.196636,
+          "bright_frac": 0.056638,
+          "edge_density": 0.056502,
+          "border_water_frac": 0.004687,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67265_97399.png",
+        "features": {
+          "water_frac": 0.001619,
+          "vegetation_frac": 0.545439,
+          "gray_frac": 0.183931,
+          "bright_frac": 0.046323,
+          "edge_density": 0.067873,
+          "border_water_frac": 0.000391,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67265_97401.png",
+        "features": {
+          "water_frac": 0.013203,
+          "vegetation_frac": 0.551072,
+          "gray_frac": 0.229929,
+          "bright_frac": 0.040554,
+          "edge_density": 0.065576,
+          "border_water_frac": 0.009766,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67262_97388.png",
+        "features": {
+          "water_frac": 0.001582,
+          "vegetation_frac": 0.518484,
+          "gray_frac": 0.161472,
+          "bright_frac": 0.05282,
+          "edge_density": 0.06193,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97394.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.515188,
+          "gray_frac": 0.164917,
+          "bright_frac": 0.043779,
+          "edge_density": 0.104032,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67263_97392.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.460718,
+          "gray_frac": 0.033186,
+          "bright_frac": 0.169609,
+          "edge_density": 0.0492,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67257_97381.png",
+        "features": {
+          "water_frac": 0.004094,
+          "vegetation_frac": 0.488359,
+          "gray_frac": 0.137524,
+          "bright_frac": 0.053772,
+          "edge_density": 0.107765,
+          "border_water_frac": 0.012109,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67257_97384.png",
+        "features": {
+          "water_frac": 0.000559,
+          "vegetation_frac": 0.509568,
+          "gray_frac": 0.198174,
+          "bright_frac": 0.083931,
+          "edge_density": 0.123159,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67261_97397.png",
+        "features": {
+          "water_frac": 0.005251,
+          "vegetation_frac": 0.498379,
+          "gray_frac": 0.167324,
+          "bright_frac": 0.099102,
+          "edge_density": 0.113253,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      }
+    ],
+    "marina": [
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97399.png",
+        "features": {
+          "water_frac": 0.017185,
+          "vegetation_frac": 0.091621,
+          "gray_frac": 0.494529,
+          "bright_frac": 0.225686,
+          "edge_density": 0.155639,
+          "border_water_frac": 0.017188,
+          "bright_on_water_frac": 0.006699
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67241_97391.png",
+        "features": {
+          "water_frac": 0.021682,
+          "vegetation_frac": 0.108242,
+          "gray_frac": 0.373896,
+          "bright_frac": 0.227996,
+          "edge_density": 0.260384,
+          "border_water_frac": 0.021875,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67241_97388.png",
+        "features": {
+          "water_frac": 0.023545,
+          "vegetation_frac": 0.155747,
+          "gray_frac": 0.328398,
+          "bright_frac": 0.249602,
+          "edge_density": 0.235298,
+          "border_water_frac": 0.030469,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67241_97390.png",
+        "features": {
+          "water_frac": 0.01542,
+          "vegetation_frac": 0.14666,
+          "gray_frac": 0.33981,
+          "bright_frac": 0.21469,
+          "edge_density": 0.267622,
+          "border_water_frac": 0.017578,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67242_97393.png",
+        "features": {
+          "water_frac": 0.009368,
+          "vegetation_frac": 0.073413,
+          "gray_frac": 0.373281,
+          "bright_frac": 0.286672,
+          "edge_density": 0.272379,
+          "border_water_frac": 0.016406,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97390.png",
+        "features": {
+          "water_frac": 0.029282,
+          "vegetation_frac": 0.385769,
+          "gray_frac": 0.151545,
+          "bright_frac": 0.074631,
+          "edge_density": 0.184503,
+          "border_water_frac": 0.046484,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67246_97398.png",
+        "features": {
+          "water_frac": 0.023071,
+          "vegetation_frac": 0.063618,
+          "gray_frac": 0.558621,
+          "bright_frac": 0.184827,
+          "edge_density": 0.221066,
+          "border_water_frac": 0.009766,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67242_97383.png",
+        "features": {
+          "water_frac": 0.023359,
+          "vegetation_frac": 0.160608,
+          "gray_frac": 0.356799,
+          "bright_frac": 0.138391,
+          "edge_density": 0.209906,
+          "border_water_frac": 0.032031,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67252_97381.png",
+        "features": {
+          "water_frac": 0.011487,
+          "vegetation_frac": 0.098242,
+          "gray_frac": 0.4425,
+          "bright_frac": 0.301533,
+          "edge_density": 0.259986,
+          "border_water_frac": 0.011328,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67248_97385.png",
+        "features": {
+          "water_frac": 0.007715,
+          "vegetation_frac": 0.038115,
+          "gray_frac": 0.367554,
+          "bright_frac": 0.365171,
+          "edge_density": 0.218097,
+          "border_water_frac": 0.003906,
+          "bright_on_water_frac": 0.002827
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67258_97382.png",
+        "features": {
+          "water_frac": 0.031326,
+          "vegetation_frac": 0.322329,
+          "gray_frac": 0.178101,
+          "bright_frac": 0.085452,
+          "edge_density": 0.148826,
+          "border_water_frac": 0.017969,
+          "bright_on_water_frac": 0.001577
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67246_97399.png",
+        "features": {
+          "water_frac": 0.028965,
+          "vegetation_frac": 0.050254,
+          "gray_frac": 0.560227,
+          "bright_frac": 0.267976,
+          "edge_density": 0.193067,
+          "border_water_frac": 0.005859,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67245_97398.png",
+        "features": {
+          "water_frac": 0.021914,
+          "vegetation_frac": 0.050278,
+          "gray_frac": 0.482727,
+          "bright_frac": 0.198606,
+          "edge_density": 0.217526,
+          "border_water_frac": 0.005078,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67241_97392.png",
+        "features": {
+          "water_frac": 0.008616,
+          "vegetation_frac": 0.05125,
+          "gray_frac": 0.387244,
+          "bright_frac": 0.248076,
+          "edge_density": 0.263869,
+          "border_water_frac": 0.007422,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67253_97381.png",
+        "features": {
+          "water_frac": 0.01272,
+          "vegetation_frac": 0.071379,
+          "gray_frac": 0.428833,
+          "bright_frac": 0.25208,
+          "edge_density": 0.244045,
+          "border_water_frac": 0.016406,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67243_97394.png",
+        "features": {
+          "water_frac": 0.005791,
+          "vegetation_frac": 0.101038,
+          "gray_frac": 0.396387,
+          "bright_frac": 0.232119,
+          "edge_density": 0.268638,
+          "border_water_frac": 0.00625,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97383.png",
+        "features": {
+          "water_frac": 0.043455,
+          "vegetation_frac": 0.236411,
+          "gray_frac": 0.185688,
+          "bright_frac": 0.107559,
+          "edge_density": 0.126369,
+          "border_water_frac": 0.015625,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67243_97395.png",
+        "features": {
+          "water_frac": 0.006267,
+          "vegetation_frac": 0.045698,
+          "gray_frac": 0.454585,
+          "bright_frac": 0.313738,
+          "edge_density": 0.264173,
+          "border_water_frac": 0.003516,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67253_97382.png",
+        "features": {
+          "water_frac": 0.010259,
+          "vegetation_frac": 0.064446,
+          "gray_frac": 0.468977,
+          "bright_frac": 0.252642,
+          "edge_density": 0.24911,
+          "border_water_frac": 0.004687,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97391.png",
+        "features": {
+          "water_frac": 0.034846,
+          "vegetation_frac": 0.476511,
+          "gray_frac": 0.128403,
+          "bright_frac": 0.053923,
+          "edge_density": 0.154994,
+          "border_water_frac": 0.018359,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67241_97389.png",
+        "features": {
+          "water_frac": 0.00897,
+          "vegetation_frac": 0.160964,
+          "gray_frac": 0.313975,
+          "bright_frac": 0.221658,
+          "edge_density": 0.251014,
+          "border_water_frac": 0.010156,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97383.png",
+        "features": {
+          "water_frac": 0.032903,
+          "vegetation_frac": 0.263096,
+          "gray_frac": 0.224729,
+          "bright_frac": 0.087178,
+          "edge_density": 0.13637,
+          "border_water_frac": 0.039844,
+          "bright_on_water_frac": 0.000718
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67244_97389.png",
+        "features": {
+          "water_frac": 0.023162,
+          "vegetation_frac": 0.142417,
+          "gray_frac": 0.476938,
+          "bright_frac": 0.18311,
+          "edge_density": 0.198165,
+          "border_water_frac": 0.006641,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67240_97381.png",
+        "features": {
+          "water_frac": 0.008865,
+          "vegetation_frac": 0.129797,
+          "gray_frac": 0.432725,
+          "bright_frac": 0.188687,
+          "edge_density": 0.233884,
+          "border_water_frac": 0.020313,
+          "bright_on_water_frac": 0.000488
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67242_97394.png",
+        "features": {
+          "water_frac": 0.008347,
+          "vegetation_frac": 0.080586,
+          "gray_frac": 0.339204,
+          "bright_frac": 0.361104,
+          "edge_density": 0.252228,
+          "border_water_frac": 0.003516,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67244_97395.png",
+        "features": {
+          "water_frac": 0.008933,
+          "vegetation_frac": 0.08501,
+          "gray_frac": 0.456287,
+          "bright_frac": 0.216641,
+          "edge_density": 0.249178,
+          "border_water_frac": 0.001953,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67243_97389.png",
+        "features": {
+          "water_frac": 0.018562,
+          "vegetation_frac": 0.111313,
+          "gray_frac": 0.46405,
+          "bright_frac": 0.185168,
+          "edge_density": 0.211396,
+          "border_water_frac": 0.005859,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67242_97392.png",
+        "features": {
+          "water_frac": 0.004424,
+          "vegetation_frac": 0.087544,
+          "gray_frac": 0.417244,
+          "bright_frac": 0.24019,
+          "edge_density": 0.257705,
+          "border_water_frac": 0.016406,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67252_97380.png",
+        "features": {
+          "water_frac": 0.010864,
+          "vegetation_frac": 0.051746,
+          "gray_frac": 0.520662,
+          "bright_frac": 0.306809,
+          "edge_density": 0.239953,
+          "border_water_frac": 0.000781,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67242_97382.png",
+        "features": {
+          "water_frac": 0.020095,
+          "vegetation_frac": 0.166777,
+          "gray_frac": 0.401384,
+          "bright_frac": 0.143445,
+          "edge_density": 0.204939,
+          "border_water_frac": 0.004297,
+          "bright_on_water_frac": 0.0
+        }
+      }
+    ],
+    "lakefront": [
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67268_97395.png",
+        "features": {
+          "water_frac": 0.018889,
+          "vegetation_frac": 0.071628,
+          "gray_frac": 0.06814,
+          "bright_frac": 0.008186,
+          "edge_density": 0.009168,
+          "border_water_frac": 0.043359,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97390.png",
+        "features": {
+          "water_frac": 0.011543,
+          "vegetation_frac": 0.355969,
+          "gray_frac": 0.124929,
+          "bright_frac": 0.058364,
+          "edge_density": 0.163249,
+          "border_water_frac": 0.06875,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97378.png",
+        "features": {
+          "water_frac": 0.029802,
+          "vegetation_frac": 0.335454,
+          "gray_frac": 0.114897,
+          "bright_frac": 0.077878,
+          "edge_density": 0.091663,
+          "border_water_frac": 0.034375,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97382.png",
+        "features": {
+          "water_frac": 0.033103,
+          "vegetation_frac": 0.239448,
+          "gray_frac": 0.136216,
+          "bright_frac": 0.074944,
+          "edge_density": 0.112518,
+          "border_water_frac": 0.031641,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97391.png",
+        "features": {
+          "water_frac": 0.020056,
+          "vegetation_frac": 0.445212,
+          "gray_frac": 0.112468,
+          "bright_frac": 0.059697,
+          "edge_density": 0.158628,
+          "border_water_frac": 0.048047,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97392.png",
+        "features": {
+          "water_frac": 0.018726,
+          "vegetation_frac": 0.381807,
+          "gray_frac": 0.214568,
+          "bright_frac": 0.062151,
+          "edge_density": 0.12814,
+          "border_water_frac": 0.039453,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97377.png",
+        "features": {
+          "water_frac": 0.030203,
+          "vegetation_frac": 0.378384,
+          "gray_frac": 0.099094,
+          "bright_frac": 0.077405,
+          "edge_density": 0.089863,
+          "border_water_frac": 0.016797,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67258_97391.png",
+        "features": {
+          "water_frac": 0.033867,
+          "vegetation_frac": 0.46073,
+          "gray_frac": 0.166919,
+          "bright_frac": 0.045093,
+          "edge_density": 0.119842,
+          "border_water_frac": 0.014453,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67261_97382.png",
+        "features": {
+          "water_frac": 0.026865,
+          "vegetation_frac": 0.165212,
+          "gray_frac": 0.089268,
+          "bright_frac": 0.052795,
+          "edge_density": 0.068831,
+          "border_water_frac": 0.014063,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97384.png",
+        "features": {
+          "water_frac": 0.013574,
+          "vegetation_frac": 0.324707,
+          "gray_frac": 0.252043,
+          "bright_frac": 0.095928,
+          "edge_density": 0.131738,
+          "border_water_frac": 0.030859,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67258_97378.png",
+        "features": {
+          "water_frac": 0.020168,
+          "vegetation_frac": 0.212437,
+          "gray_frac": 0.280693,
+          "bright_frac": 0.07751,
+          "edge_density": 0.150987,
+          "border_water_frac": 0.028125,
+          "bright_on_water_frac": 0.001169
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97381.png",
+        "features": {
+          "water_frac": 0.016724,
+          "vegetation_frac": 0.236826,
+          "gray_frac": 0.099485,
+          "bright_frac": 0.061643,
+          "edge_density": 0.08917,
+          "border_water_frac": 0.016797,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97379.png",
+        "features": {
+          "water_frac": 0.02803,
+          "vegetation_frac": 0.164641,
+          "gray_frac": 0.173252,
+          "bright_frac": 0.072517,
+          "edge_density": 0.132627,
+          "border_water_frac": 0.016797,
+          "bright_on_water_frac": 0.001475
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67261_97384.png",
+        "features": {
+          "water_frac": 0.020754,
+          "vegetation_frac": 0.199575,
+          "gray_frac": 0.173704,
+          "bright_frac": 0.102278,
+          "edge_density": 0.104974,
+          "border_water_frac": 0.013672,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97378.png",
+        "features": {
+          "water_frac": 0.020583,
+          "vegetation_frac": 0.253462,
+          "gray_frac": 0.19197,
+          "bright_frac": 0.075491,
+          "edge_density": 0.140318,
+          "border_water_frac": 0.01875,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67258_97383.png",
+        "features": {
+          "water_frac": 0.022026,
+          "vegetation_frac": 0.416418,
+          "gray_frac": 0.194971,
+          "bright_frac": 0.096165,
+          "edge_density": 0.148732,
+          "border_water_frac": 0.023047,
+          "bright_on_water_frac": 0.000925
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67258_97390.png",
+        "features": {
+          "water_frac": 0.026799,
+          "vegetation_frac": 0.423557,
+          "gray_frac": 0.163604,
+          "bright_frac": 0.050244,
+          "edge_density": 0.138659,
+          "border_water_frac": 0.009375,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67261_97383.png",
+        "features": {
+          "water_frac": 0.024712,
+          "vegetation_frac": 0.16498,
+          "gray_frac": 0.167319,
+          "bright_frac": 0.101548,
+          "edge_density": 0.094477,
+          "border_water_frac": 0.005078,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97377.png",
+        "features": {
+          "water_frac": 0.027979,
+          "vegetation_frac": 0.348052,
+          "gray_frac": 0.204253,
+          "bright_frac": 0.090618,
+          "edge_density": 0.129465,
+          "border_water_frac": 0.005859,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67266_97406.png",
+        "features": {
+          "water_frac": 0.015608,
+          "vegetation_frac": 0.375337,
+          "gray_frac": 0.232224,
+          "bright_frac": 0.148755,
+          "edge_density": 0.070638,
+          "border_water_frac": 0.011328,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67261_97378.png",
+        "features": {
+          "water_frac": 0.013342,
+          "vegetation_frac": 0.199629,
+          "gray_frac": 0.046216,
+          "bright_frac": 0.056057,
+          "edge_density": 0.052542,
+          "border_water_frac": 0.010156,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67263_97401.png",
+        "features": {
+          "water_frac": 0.015527,
+          "vegetation_frac": 0.086626,
+          "gray_frac": 0.465444,
+          "bright_frac": 0.202576,
+          "edge_density": 0.199914,
+          "border_water_frac": 0.026562,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67258_97392.png",
+        "features": {
+          "water_frac": 0.024084,
+          "vegetation_frac": 0.378806,
+          "gray_frac": 0.254363,
+          "bright_frac": 0.081421,
+          "edge_density": 0.124461,
+          "border_water_frac": 0.003906,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97386.png",
+        "features": {
+          "water_frac": 0.019939,
+          "vegetation_frac": 0.314475,
+          "gray_frac": 0.158323,
+          "bright_frac": 0.068145,
+          "edge_density": 0.149758,
+          "border_water_frac": 0.010156,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67258_97381.png",
+        "features": {
+          "water_frac": 0.023484,
+          "vegetation_frac": 0.218616,
+          "gray_frac": 0.179202,
+          "bright_frac": 0.081936,
+          "edge_density": 0.139978,
+          "border_water_frac": 0.007422,
+          "bright_on_water_frac": 0.000642
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97379.png",
+        "features": {
+          "water_frac": 0.015642,
+          "vegetation_frac": 0.25302,
+          "gray_frac": 0.116614,
+          "bright_frac": 0.063855,
+          "edge_density": 0.084028,
+          "border_water_frac": 0.004687,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67257_97378.png",
+        "features": {
+          "water_frac": 0.01583,
+          "vegetation_frac": 0.323818,
+          "gray_frac": 0.321606,
+          "bright_frac": 0.074121,
+          "edge_density": 0.14168,
+          "border_water_frac": 0.0125,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97392.png",
+        "features": {
+          "water_frac": 0.022842,
+          "vegetation_frac": 0.408027,
+          "gray_frac": 0.197788,
+          "bright_frac": 0.078337,
+          "edge_density": 0.118657,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67259_97380.png",
+        "features": {
+          "water_frac": 0.014153,
+          "vegetation_frac": 0.185173,
+          "gray_frac": 0.131821,
+          "bright_frac": 0.064102,
+          "edge_density": 0.113448,
+          "border_water_frac": 0.016406,
+          "bright_on_water_frac": 0.001052
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67260_97398.png",
+        "features": {
+          "water_frac": 0.009001,
+          "vegetation_frac": 0.204314,
+          "gray_frac": 0.397371,
+          "bright_frac": 0.166396,
+          "edge_density": 0.14119,
+          "border_water_frac": 0.019141,
+          "bright_on_water_frac": 0.0
+        }
+      }
+    ],
+    "dense_residential": [
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67262_97405.png",
+        "features": {
+          "water_frac": 0.005984,
+          "vegetation_frac": 0.026357,
+          "gray_frac": 0.640974,
+          "bright_frac": 0.193909,
+          "edge_density": 0.193897,
+          "border_water_frac": 0.003906,
+          "bright_on_water_frac": 0.001311
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67251_97378.png",
+        "features": {
+          "water_frac": 0.001912,
+          "vegetation_frac": 0.029067,
+          "gray_frac": 0.55252,
+          "bright_frac": 0.334231,
+          "edge_density": 0.2322,
+          "border_water_frac": 0.005469,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67250_97378.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.024612,
+          "gray_frac": 0.562769,
+          "bright_frac": 0.313469,
+          "edge_density": 0.218239,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67247_97399.png",
+        "features": {
+          "water_frac": 0.008162,
+          "vegetation_frac": 0.039521,
+          "gray_frac": 0.5948,
+          "bright_frac": 0.279136,
+          "edge_density": 0.198557,
+          "border_water_frac": 0.008594,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67248_97378.png",
+        "features": {
+          "water_frac": 0.00063,
+          "vegetation_frac": 0.042141,
+          "gray_frac": 0.60019,
+          "bright_frac": 0.220383,
+          "edge_density": 0.207166,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67247_97378.png",
+        "features": {
+          "water_frac": 0.003577,
+          "vegetation_frac": 0.049939,
+          "gray_frac": 0.589871,
+          "bright_frac": 0.236553,
+          "edge_density": 0.21373,
+          "border_water_frac": 0.000781,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67241_97378.png",
+        "features": {
+          "water_frac": 0.008154,
+          "vegetation_frac": 0.0802,
+          "gray_frac": 0.615361,
+          "bright_frac": 0.205674,
+          "edge_density": 0.211255,
+          "border_water_frac": 0.011328,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67241_97379.png",
+        "features": {
+          "water_frac": 0.005691,
+          "vegetation_frac": 0.073088,
+          "gray_frac": 0.606716,
+          "bright_frac": 0.198752,
+          "edge_density": 0.215751,
+          "border_water_frac": 0.001953,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67240_97378.png",
+        "features": {
+          "water_frac": 0.001465,
+          "vegetation_frac": 0.071863,
+          "gray_frac": 0.583481,
+          "bright_frac": 0.215876,
+          "edge_density": 0.231984,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67247_97398.png",
+        "features": {
+          "water_frac": 0.002781,
+          "vegetation_frac": 0.054985,
+          "gray_frac": 0.576941,
+          "bright_frac": 0.2324,
+          "edge_density": 0.218246,
+          "border_water_frac": 0.013672,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67252_97379.png",
+        "features": {
+          "water_frac": 0.005625,
+          "vegetation_frac": 0.02196,
+          "gray_frac": 0.534995,
+          "bright_frac": 0.294375,
+          "edge_density": 0.234259,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67252_97378.png",
+        "features": {
+          "water_frac": 0.003828,
+          "vegetation_frac": 0.026709,
+          "gray_frac": 0.533843,
+          "bright_frac": 0.297898,
+          "edge_density": 0.231521,
+          "border_water_frac": 0.000391,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67258_97397.png",
+        "features": {
+          "water_frac": 0.010005,
+          "vegetation_frac": 0.05522,
+          "gray_frac": 0.609253,
+          "bright_frac": 0.205066,
+          "edge_density": 0.183514,
+          "border_water_frac": 0.009375,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67250_97387.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.083088,
+          "gray_frac": 0.550129,
+          "bright_frac": 0.256504,
+          "edge_density": 0.23182,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67251_97387.png",
+        "features": {
+          "water_frac": 0.001147,
+          "vegetation_frac": 0.069219,
+          "gray_frac": 0.525454,
+          "bright_frac": 0.273418,
+          "edge_density": 0.234008,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67248_97381.png",
+        "features": {
+          "water_frac": 0.002119,
+          "vegetation_frac": 0.090244,
+          "gray_frac": 0.565815,
+          "bright_frac": 0.238054,
+          "edge_density": 0.201737,
+          "border_water_frac": 0.000391,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67248_97382.png",
+        "features": {
+          "water_frac": 0.001416,
+          "vegetation_frac": 0.105869,
+          "gray_frac": 0.551748,
+          "bright_frac": 0.244377,
+          "edge_density": 0.212474,
+          "border_water_frac": 0.000781,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67249_97378.png",
+        "features": {
+          "water_frac": 0.00334,
+          "vegetation_frac": 0.05593,
+          "gray_frac": 0.53894,
+          "bright_frac": 0.246072,
+          "edge_density": 0.208611,
+          "border_water_frac": 0.003906,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67262_97404.png",
+        "features": {
+          "water_frac": 0.00249,
+          "vegetation_frac": 0.042339,
+          "gray_frac": 0.563716,
+          "bright_frac": 0.204092,
+          "edge_density": 0.178006,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.00249
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67262_97403.png",
+        "features": {
+          "water_frac": 0.001116,
+          "vegetation_frac": 0.035813,
+          "gray_frac": 0.564482,
+          "bright_frac": 0.199346,
+          "edge_density": 0.173156,
+          "border_water_frac": 0.001563,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67250_97386.png",
+        "features": {
+          "water_frac": 0.001704,
+          "vegetation_frac": 0.092661,
+          "gray_frac": 0.541013,
+          "bright_frac": 0.241282,
+          "edge_density": 0.216153,
+          "border_water_frac": 0.000781,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67243_97379.png",
+        "features": {
+          "water_frac": 0.0026,
+          "vegetation_frac": 0.096997,
+          "gray_frac": 0.551538,
+          "bright_frac": 0.229561,
+          "edge_density": 0.204729,
+          "border_water_frac": 0.001563,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67243_97378.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.103799,
+          "gray_frac": 0.551079,
+          "bright_frac": 0.209146,
+          "edge_density": 0.210862,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67242_97379.png",
+        "features": {
+          "water_frac": 0.0,
+          "vegetation_frac": 0.092532,
+          "gray_frac": 0.543291,
+          "bright_frac": 0.204736,
+          "edge_density": 0.218486,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67253_97378.png",
+        "features": {
+          "water_frac": 0.00104,
+          "vegetation_frac": 0.066504,
+          "gray_frac": 0.52365,
+          "bright_frac": 0.246272,
+          "edge_density": 0.209697,
+          "border_water_frac": 0.0,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67245_97392.png",
+        "features": {
+          "water_frac": 0.004858,
+          "vegetation_frac": 0.093154,
+          "gray_frac": 0.549695,
+          "bright_frac": 0.20937,
+          "edge_density": 0.207242,
+          "border_water_frac": 0.006641,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67248_97399.png",
+        "features": {
+          "water_frac": 0.009189,
+          "vegetation_frac": 0.069521,
+          "gray_frac": 0.538879,
+          "bright_frac": 0.216287,
+          "edge_density": 0.21369,
+          "border_water_frac": 0.001953,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67242_97378.png",
+        "features": {
+          "water_frac": 0.003674,
+          "vegetation_frac": 0.124758,
+          "gray_frac": 0.5478,
+          "bright_frac": 0.20563,
+          "edge_density": 0.219123,
+          "border_water_frac": 0.005859,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67253_97383.png",
+        "features": {
+          "water_frac": 0.006497,
+          "vegetation_frac": 0.060896,
+          "gray_frac": 0.484021,
+          "bright_frac": 0.306538,
+          "edge_density": 0.236867,
+          "border_water_frac": 0.003516,
+          "bright_on_water_frac": 0.0
+        }
+      },
+      {
+        "image": "/Users/ncg/Desktop/misused-land-detector/output/ward_43/tiles/tile_67264_97406.png",
+        "features": {
+          "water_frac": 0.001067,
+          "vegetation_frac": 0.053079,
+          "gray_frac": 0.540554,
+          "bright_frac": 0.200374,
+          "edge_density": 0.190802,
+          "border_water_frac": 0.002344,
+          "bright_on_water_frac": 0.0
+        }
+      }
+    ]
+  },
+  "summary": {
+    "positive_val_count": 120,
+    "negatives_per_category": 30,
+    "negative_total_count": 120,
+    "candidate_negatives_scored": 516
+  }
+}

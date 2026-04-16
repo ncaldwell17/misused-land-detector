@@ -5,7 +5,9 @@ import re
 import sys
 from pathlib import Path
 
+import numpy as np
 from dotenv import load_dotenv
+from PIL import Image
 
 from utils import get_required_env, get_tiles_dir_for_ward
 
@@ -36,6 +38,8 @@ def main() -> int:
 
     paired: list[dict[str, str]] = []
     unpaired: list[Path] = []
+    positive_pairs = 0
+    negative_pairs = 0
 
     for tile_path in tile_paths:
         match = TILE_REGEX.match(tile_path.name)
@@ -46,6 +50,12 @@ def main() -> int:
         mask_path = (masks_dir / f"tile_{tile_x}_{tile_y}.png").resolve()
 
         if mask_path.exists():
+            with Image.open(mask_path) as mask_img:
+                mask = np.asarray(mask_img.convert("L"), dtype=np.uint8)
+            if (mask > 127).any():
+                positive_pairs += 1
+            else:
+                negative_pairs += 1
             paired.append(
                 {
                     "image": str(tile_path),
@@ -56,6 +66,8 @@ def main() -> int:
             unpaired.append(tile_path)
 
     print(f"Paired tiles: {len(paired)}")
+    print(f"  Positive pairs: {positive_pairs}")
+    print(f"  Negative pairs: {negative_pairs}")
     print(f"Unpaired tiles: {len(unpaired)}")
 
     dataset_path = (tile_dir / "dataset.json").resolve()
